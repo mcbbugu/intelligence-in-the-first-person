@@ -2,8 +2,8 @@
   "id": "BookFn-R1",
   "sourceCommit": "b43cfd809cd67f52c222e2bdc56d7b394c20fd5d",
   "upstreamAtR1Start": "ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a",
-  "stage": "R1-06a",
-  "state": "all 18 original units mapped to separate body candidates; introduction/conclusion and whole-book review pending; not adopted",
+  "stage": "R1-06b",
+  "state": "all 18 original units mapped, framing complete, all nine candidate files read together; five bounded precision proposals remain unapplied; not adopted",
   "candidateFiles": [
     {
       "path": "thought-system/candidates/BookFn-R1/S01.md",
@@ -111,7 +111,7 @@
     ],
     "totalOriginalUnits": 18
   },
-  "next": "R1-06b: whole-candidate audit of all nine files, key counterexamples and source/reader boundary; prepare author decision without adoption.",
+  "next": "R1-06c: resolve the exact candidate edits and presentation seams; keep independent reading and author adoption separate. Do not automatically adopt, publish, or expand.",
   "limitations": "Coverage is candidate source-unit mapping, not book completion; no author adoption, no independent reader evaluation. Candidate grouping does not determine formal chapter boundaries.",
   "candidateReadingOrder": [
     "INTRO.md",
@@ -140,5 +140,16 @@
       "noteAnchors": 4,
       "status": "candidate text and local review complete, not adopted"
     }
-  ]
+  ],
+  "wholeCandidateReview": {
+    "path": "thought-system/reviews/BookFn-R1-06b.md",
+    "baseline": "4224eaca56a200acee80a79bacb0513190b2eebb",
+    "precisionProposals": "thought-system/reviews/BookFn-R1-06b-edits.json",
+    "candidateFilesRead": 9,
+    "noteDefinitions": 91,
+    "noteOccurrences": 94,
+    "relativeLinksResolved": 15,
+    "independentReaderEvaluation": false,
+    "authorAdopted": false
+  }
 }

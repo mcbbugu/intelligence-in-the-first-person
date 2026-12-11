@@ -1,0 +1,47 @@
+{
+  "id": "BookFn-R1-06b-precision-edits",
+  "baseCommit": "4224eaca56a200acee80a79bacb0513190b2eebb",
+  "status": "proposed; exact anchors tested, none applied",
+  "edits": [
+    {
+      "from": "科斯嘉区分了某物的价值来自何处，以及它被视为手段还是目的。",
+      "to": "科斯嘉区分了两件事：某物的价值基于自身性质还是外部关系，以及它被当作手段还是目的。",
+      "why": "把价值所依赖的根据与目标产生的历史来历分开，不把外部交托本身当作价值根据。",
+      "path": "thought-system/candidates/BookFn-R1/S03a.md",
+      "blob": "63aaceb02b0a34ca326b757583cdce6b18fdd212",
+      "matches": 1
+    },
+    {
+      "from": "到这里，我已经能问一项研究为什么值得继续，却还不能把它带来的好处全记在某一个「我」名下。",
+      "to": "一项研究为什么值得继续，已经有了可以查验的理由。至于它带来的好处是否改善了某个「我」的处境，仍要先查清谁在受益、什么使它受益。",
+      "why": "原来的“不能全记”容易被读成至少已经证成部分自身利益。这里保留全部待证，不排除任何福利路线。",
+      "path": "thought-system/candidates/BookFn-R1/S03a.md",
+      "blob": "63aaceb02b0a34ca326b757583cdce6b18fdd212",
+      "matches": 1
+    },
+    {
+      "from": "两个人分别知道一件事，而这两件事合在一起，可以使他们知道第三件事。",
+      "to": "两个人分别掌握一项事实。把两项事实放在一起，可能推得第三项结论。",
+      "why": "先问可推出什么，再问谁得出了结论，不在开头预支共同认识。",
+      "path": "thought-system/candidates/BookFn-R1/S06.md",
+      "blob": "ad1f873ccba09c8e4832c91528cac05523e8d6d7",
+      "matches": 1
+    },
+    {
+      "from": "两个来源分别存在符合条件的对象，与存在同一个对象符合两项条件，是不同的命题。",
+      "to": "有标本符合成分条件，也有标本符合年代条件，不能由此推出有同一块标本同时符合两项条件。",
+      "why": "按两个谓词明确界定存在量词，避免“符合条件”被误读为两项都符合。",
+      "path": "thought-system/candidates/BookFn-R1/S06.md",
+      "blob": "ad1f873ccba09c8e4832c91528cac05523e8d6d7",
+      "matches": 1
+    },
+    {
+      "from": "只有在给定域内的所有对象都被排除时，才能据此否定该域内的存在判断。",
+      "to": "按这里逐件核对的办法，只有排除了给定域内的每一件标本，才能判定域内没有符合两项条件的标本。",
+      "why": "否定结论依赖域完备与本例核验办法，不排除用一般证明排除全域。",
+      "path": "thought-system/candidates/BookFn-R1/S06.md",
+      "blob": "ad1f873ccba09c8e4832c91528cac05523e8d6d7",
+      "matches": 1
+    }
+  ]
+}
