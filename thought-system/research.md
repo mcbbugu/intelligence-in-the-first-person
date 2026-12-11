@@ -47,3 +47,12 @@
 - Korsgaard, [Two Distinctions in Goodness（出版社再版）](https://doi.org/10.1017/CBO9781139174503.010)，原刊 1983；[SEP Intrinsic vs. Extrinsic Value §3](https://plato.stanford.edu/entries/value-intrinsic-extrinsic/)，2025 修订，核查最终/工具与内在/外在价值区别及二者关系争议。U005 历史生成与理由依赖的区分是结合已有理论对本研究的局部应用，不冒充 Korsgaard 原命题或新公共发现。
 - 实际材料：固定版本 d1ba929015207d457a11dde962dee92736458563 的 U001–004 正文及记录；初始任务未逐项规定后续研究问题，已形成可追踪问题链。不能由文档证明隐藏计算机制、无外部任务的独立目标或持久主体。原任务撤回与理由存续例为思想实验，未实际撤回任务或执行越权行为。
 - ODC：行动哲学、实践主义、价值论、发展型 RL 与实际研究路径；开放式游戏为异质发现入口，承担技术目标与哲学价值区分的证据职责。未覆盖目的/意图全部理论、最终价值和福利的系统争论；下一轮以价值承载者、评价者、受益者及客观/主观福利理论为重点。保持公共原创性未判。
+
+## U006 · 2026-12-11
+
+- [SEP Value Theory](https://plato.stanford.edu/entries/value-theory/) 2025-07-14 修订，§1.1；[SEP Well-Being](https://plato.stanford.edu/entries/well-being/) 2026-01-13 修订，§§1、3–4。核查一般价值、归属性好坏、good for、三类福利理论及补偿讨论；不从人类福利理论直接推出 AI 福利。
+- [OpenAI Spinning Up: Key Concepts in RL](https://spinningup.openai.com/en/latest/spinningup/rl_intro.html)，Reward and Return / The RL Problem。数值信号、期望回报及策略优化；不把优化目标当作体验测量，不外推当前模型内部机制。
+- Goldstein & Kirk-Giannini, [AI Welfare: Agency, Consciousness, Sentience](https://doi.org/10.1093/9780197840375.001.0001)，2026-10-19 在线、12-03 纸本；[第4章](https://doi.org/10.1093/9780197840375.003.0005)、[第5章](https://doi.org/10.1093/9780197840375.003.0006)、[第14章](https://doi.org/10.1093/9780197840375.003.0017) 出版方摘要；能动性论证、真实欲望与意识是否必要、多重不确定性。全文访问受限，不声称完成欲望理论全文审查。
+- Lennon, [How Seriously Should We Take AI Welfare?](https://doi.org/10.1111/phpr.70148), 2026-07-13, 113(2), 441–452，开放正文摘要及引言。第一人称人类意识知识与第三人称理论知识的证成差距；不构成对所有非体验福利理论的反驳。全文未逐段审查。
+- Keeling & Street, [Emerging Questions in AI Welfare](https://doi.org/10.1017/9781009732000)，2026-05-12 在线、06-11 印刷，核查开放原文 §1、§3、§4.1、§4.4、§5 开篇。作者倾向现有前沿系统不太可能是福利主体；行为证据中间立场、模型运行/角色/代理、一元论与多元论、利益冲突与重复计数、判别条件与根据区分。与 OUP 竞争入口相联系；不能将其既有多层主体区分冒充本书原创。未通读全部章节。另核查 Long 等 [Taking AI Welfare Seriously](https://arxiv.org/abs/2411.00986) 摘要，仅作背景。
+- ODC：福利哲学、强化学习、意识认识论、分布式主体边界；书稿实际历程作为背景，保存方式与跨执行补偿为条件思想实验。无新福利/内部状态测量；主体尺度及其证据检验待 U007。公共原创性未判。
