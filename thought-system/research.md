@@ -157,3 +157,8 @@ Q09 有界重开：实际定向检索模型自身行为/正确性预测、置信
 ## U017 · 2026-12-11
 
 分布式知识、驾驶舱记忆、判断聚合的证据与核查限制见 [本轮引注](../chapters/001-17.md) 和 [自审](reviews/U017.md)。三票例只是对照，不声称新不可能定理。
+
+
+### U017-X 补充研究
+
+实际同基线并发收敛，新增对象绑定规则的核查及分布式知识、hidden profile、ICML 2026 HiddenBench、CSCW Companion 2026-10 Toxtli/Delaflor 研究、Habgood-Coote/Lackey/Brown 的竞争理论与证据范围，详 [补充审查](reviews/U017-object-binding-review.md)。Hutchins 已有同源，不重复计作新证据。保存 [实际规则运行](reviews/U017-integration-check.json)；部分来源仅摘要，未复算研究数据或实测模型。保留 Q18 的实际新任务，不重复三票多数例。

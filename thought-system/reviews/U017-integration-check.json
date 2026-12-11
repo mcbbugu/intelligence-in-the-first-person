@@ -1,0 +1,208 @@
+{
+  "id": "U017-integration-check",
+  "scope": "Actual deterministic rule execution on five constructed inputs; fixed object domain A,B; no model or museum data",
+  "question": "exists x in {A,B}: P(x) and Q(x)",
+  "rules": {
+    "unbound": "positive in each source, ignoring identity; otherwise undetermined",
+    "joined": "unique consistent value per key/predicate, missing or conflicting => null. False in either excludes; both true supports; otherwise unresolved. Existential yes if any supported, no if all excluded, otherwise undetermined."
+  },
+  "results": [
+    {
+      "id": "aligned",
+      "p": [
+        [
+          "A",
+          true
+        ],
+        [
+          "B",
+          false
+        ]
+      ],
+      "q": [
+        [
+          "A",
+          true
+        ],
+        [
+          "B",
+          false
+        ]
+      ],
+      "unbound": "yes",
+      "states": [
+        {
+          "id": "A",
+          "p": true,
+          "q": true,
+          "verdict": "supported"
+        },
+        {
+          "id": "B",
+          "p": false,
+          "q": false,
+          "verdict": "excluded"
+        }
+      ],
+      "joined": "yes"
+    },
+    {
+      "id": "swapped",
+      "p": [
+        [
+          "A",
+          true
+        ],
+        [
+          "B",
+          false
+        ]
+      ],
+      "q": [
+        [
+          "A",
+          false
+        ],
+        [
+          "B",
+          true
+        ]
+      ],
+      "unbound": "yes",
+      "states": [
+        {
+          "id": "A",
+          "p": true,
+          "q": false,
+          "verdict": "excluded"
+        },
+        {
+          "id": "B",
+          "p": false,
+          "q": true,
+          "verdict": "excluded"
+        }
+      ],
+      "joined": "no"
+    },
+    {
+      "id": "missing",
+      "p": [
+        [
+          "A",
+          true
+        ],
+        [
+          "B",
+          false
+        ]
+      ],
+      "q": [
+        [
+          "B",
+          true
+        ]
+      ],
+      "unbound": "yes",
+      "states": [
+        {
+          "id": "A",
+          "p": true,
+          "q": null,
+          "verdict": "unresolved"
+        },
+        {
+          "id": "B",
+          "p": false,
+          "q": true,
+          "verdict": "excluded"
+        }
+      ],
+      "joined": "undetermined"
+    },
+    {
+      "id": "conflict",
+      "p": [
+        [
+          "A",
+          true
+        ],
+        [
+          "B",
+          false
+        ]
+      ],
+      "q": [
+        [
+          "A",
+          true
+        ],
+        [
+          "A",
+          false
+        ],
+        [
+          "B",
+          true
+        ]
+      ],
+      "unbound": "yes",
+      "states": [
+        {
+          "id": "A",
+          "p": true,
+          "q": null,
+          "verdict": "unresolved"
+        },
+        {
+          "id": "B",
+          "p": false,
+          "q": true,
+          "verdict": "excluded"
+        }
+      ],
+      "joined": "undetermined"
+    },
+    {
+      "id": "irrelevant_update",
+      "p": [
+        [
+          "A",
+          true
+        ],
+        [
+          "B",
+          false
+        ]
+      ],
+      "q": [
+        [
+          "A",
+          true
+        ],
+        [
+          "B",
+          true
+        ]
+      ],
+      "unbound": "yes",
+      "states": [
+        {
+          "id": "A",
+          "p": true,
+          "q": true,
+          "verdict": "supported"
+        },
+        {
+          "id": "B",
+          "p": false,
+          "q": true,
+          "verdict": "excluded"
+        }
+      ],
+      "joined": "yes"
+    }
+  ],
+  "replay": "function calc(c){function value(rows,k){let s=[...new Set(rows.filter(r=>r[0]===k).map(r=>r[1]))];return s.length===1?s[0]:null}let states=[\"A\",\"B\"].map(k=>{const p=value(c.p,k),q=value(c.q,k);return {id:k,p,q,verdict:p===false||q===false?\"excluded\":p===true&&q===true?\"supported\":\"unresolved\"}});return {...c,unbound:c.p.some(r=>r[1])&&c.q.some(r=>r[1])?\"yes\":\"undetermined\",states,joined:states.some(r=>r.verdict===\"supported\")?\"yes\":states.every(r=>r.verdict===\"excluded\")?\"no\":\"undetermined\"}}",
+  "limits": "Assumed accurate identity binding, stipulated evidence procedure and domain; not all group knowledge or conflict logic. Both rules can access all records. Initial/swapped cases equal marginal truth counts but differing object-specific facts. No inference about current model cognition, subjectivity, or welfare."
+}
