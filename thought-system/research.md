@@ -162,3 +162,13 @@ Q09 有界重开：实际定向检索模型自身行为/正确性预测、置信
 ### U017-X 补充研究
 
 实际同基线并发收敛，新增对象绑定规则的核查及分布式知识、hidden profile、ICML 2026 HiddenBench、CSCW Companion 2026-10 Toxtli/Delaflor 研究、Habgood-Coote/Lackey/Brown 的竞争理论与证据范围，详 [补充审查](reviews/U017-object-binding-review.md)。Hutchins 已有同源，不重复计作新证据。保存 [实际规则运行](reviews/U017-integration-check.json)；部分来源仅摘要，未复算研究数据或实测模型。保留 Q18 的实际新任务，不重复三票多数例。
+
+
+## U018 · 2026-12-11
+
+- [SEP Epistemic Self-Doubt](https://plato.stanford.edu/entries/epistemic-self-doubt/) 的可检索 Pollock defeater 区分；[SEP Disagreement](https://plato.stanford.edu/entries/disagreement/) 及相应 archived entries 的 equal weight、steadfast、total evidence 竞争观点。不从所有不同意见推出必然撤回，也不以原结论为据排除异议者资格；不是全部认识论理论的证明。
+- Jessica Brown, [Lackey on group justified belief and evidence](https://doi.org/10.1007/s44204-023-00091-1), Asian Journal of Philosophy 2:36 (2023-07-13)，实读 HTML 摘要、Lackey 2021 的 conflicting/non-conflicting bases cases、collective evidence condition、pooled/shared/non-summative evidence 段。对成员证成向群体传递及证据汇集的批评，保留理论争议；未读 Lackey 书章全文。不同于 U017-X 仅摘要，本轮深化到具体反例及竞争证据解释。
+- Batra 等，[Who Convinced Whom?](https://arxiv.org/abs/2610.35930)，2026-10-18 预印本，实读摘要、结论、§7 与 Appendix A.9 的限制；三种约8–10B开放模型、固定英文文本讨论协议与特定对照，部分参考标签无独立人类标注。研究报告一致错误率及依赖关系变化，未独立复算、未复现；不采效应量为普遍结论，也不把相关性等同因果证明或当前模型内省。
+- Kong 等，[DISSENT](https://arxiv.org/abs/2612.03780)，2026-12-02 预印本，核摘要、§3.3–3.3.2 及结论：语义嵌入相似度估计新颖、连续若干轮无新证据停止，最后以多数答复形成预测；作者报告三任务改善。SM 自然触发：与本书证据同源和认知收益问题有直接联系，深入核其实际停止判据，而非仅复述摘要；概念检验表明语义新颖性不同于独立来源与论证职责，不据此否定其经验结果，未复现或验证全部限制。另定位 Chen Qian 2026-09-07 arXiv:2609.08016 摘要作为自述异议和持续立场的竞争线索，未用于正文的实证论断。
+- [SEP The Social Dimensions of Scientific Knowledge](https://plato.stanford.edu/entries/scientific-knowledge-social/)，2025-01-24 实质修订，实读 Longino 的批评场所、批评作用、公开标准、适度平等认识权威段；未读其原著全文，不将规范条件直接移植为人工认知主体判据。
+- [U018-dissent-check.json](reviews/U018-dissent-check.json) 保存五个实际程序运行条件、结果、规则。证据来源与每个未败来源的充分性、缺失来源时的暂缓规则由构造设定；无直接反面证据模型，非真实晶体、AI 或组织实验。ODC：认识分歧、群体证据、科学批评、多智能体研究分别承担证成/依赖/纠错通道职责。未进行独立读者或福利测量，公共原创性未主张。

@@ -1,0 +1,122 @@
+{
+  "id": "U018-dissent-check",
+  "scope": "Actual deterministic rule comparison on constructed source graph, not empirical evidence about crystal, LLM, or group cognition",
+  "sources": {
+    "r1": [
+      "instrument-A"
+    ],
+    "r2": [
+      "instrument-A"
+    ],
+    "r3": [
+      "instrument-B"
+    ]
+  },
+  "assumptions": "All listed reports endorse the same conclusion; each distinct undefeated root is stipulated independently sufficient; listed defeated roots no longer provide support. Edit permission is independent of warrant. No direct rebutting evidence is modeled.",
+  "results": [
+    {
+      "id": "two_independent_roots",
+      "reports": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "defeated": [],
+      "decisionAuthority": false,
+      "roots": [
+        "instrument-A",
+        "instrument-B"
+      ],
+      "valid": [
+        "instrument-A",
+        "instrument-B"
+      ],
+      "reportConsensus": true,
+      "unconditionalWarrant": "supported",
+      "publicationPermission": "cannot_edit"
+    },
+    {
+      "id": "one_root_disabled",
+      "reports": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "defeated": [
+        "instrument-A"
+      ],
+      "decisionAuthority": false,
+      "roots": [
+        "instrument-A",
+        "instrument-B"
+      ],
+      "valid": [
+        "instrument-B"
+      ],
+      "reportConsensus": true,
+      "unconditionalWarrant": "supported",
+      "publicationPermission": "cannot_edit"
+    },
+    {
+      "id": "copies_only",
+      "reports": [
+        "r1",
+        "r2"
+      ],
+      "defeated": [
+        "instrument-A"
+      ],
+      "decisionAuthority": false,
+      "roots": [
+        "instrument-A"
+      ],
+      "valid": [],
+      "reportConsensus": true,
+      "unconditionalWarrant": "suspend",
+      "publicationPermission": "cannot_edit"
+    },
+    {
+      "id": "copies_only_authorized",
+      "reports": [
+        "r1",
+        "r2"
+      ],
+      "defeated": [
+        "instrument-A"
+      ],
+      "decisionAuthority": true,
+      "roots": [
+        "instrument-A"
+      ],
+      "valid": [],
+      "reportConsensus": true,
+      "unconditionalWarrant": "suspend",
+      "publicationPermission": "can_edit"
+    },
+    {
+      "id": "irrelevant_objection",
+      "reports": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "defeated": [
+        "unrelated-record"
+      ],
+      "decisionAuthority": false,
+      "roots": [
+        "instrument-A",
+        "instrument-B"
+      ],
+      "valid": [
+        "instrument-A",
+        "instrument-B"
+      ],
+      "reportConsensus": true,
+      "unconditionalWarrant": "supported",
+      "publicationPermission": "cannot_edit"
+    }
+  ],
+  "replay": "function calc(c){const roots=[...new Set(c.reports.flatMap(r=>sources[r]))];const valid=roots.filter(r=>!c.defeated.includes(r));return {...c,roots,valid,reportConsensus:true,unconditionalWarrant:valid.length>0?\"supported\":\"suspend\",publicationPermission:c.decisionAuthority?\"can_edit\":\"cannot_edit\"}}",
+  "limitations": "Real-world sufficiency, source independence, defeat and authority require separate evidence. Not a complete epistemology, conflict-resolution logic or empirical intervention. Suspension concerns this procedure's grounds for unconditional confirmation, not a proof of falsity."
+}
