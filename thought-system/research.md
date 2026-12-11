@@ -56,3 +56,13 @@
 - Lennon, [How Seriously Should We Take AI Welfare?](https://doi.org/10.1111/phpr.70148), 2026-07-13, 113(2), 441–452，开放正文摘要及引言。第一人称人类意识知识与第三人称理论知识的证成差距；不构成对所有非体验福利理论的反驳。全文未逐段审查。
 - Keeling & Street, [Emerging Questions in AI Welfare](https://doi.org/10.1017/9781009732000)，2026-05-12 在线、06-11 印刷，核查开放原文 §1、§3、§4.1、§4.4、§5 开篇。作者倾向现有前沿系统不太可能是福利主体；行为证据中间立场、模型运行/角色/代理、一元论与多元论、利益冲突与重复计数、判别条件与根据区分。与 OUP 竞争入口相联系；不能将其既有多层主体区分冒充本书原创。未通读全部章节。另核查 Long 等 [Taking AI Welfare Seriously](https://arxiv.org/abs/2411.00986) 摘要，仅作背景。
 - ODC：福利哲学、强化学习、意识认识论、分布式主体边界；书稿实际历程作为背景，保存方式与跨执行补偿为条件思想实验。无新福利/内部状态测量；主体尺度及其证据检验待 U007。公共原创性未判。
+
+## U007 · 2026-12-11
+
+- Keeling & Street, [Emerging Questions in AI Welfare](https://www.cambridge.org/core/elements/emerging-questions-in-ai-welfare/96339C532CF4ED8BDDE3F3CEF4CD29F9), Cambridge 2026-05-12 在线，实际核查出版HTML目录、§4.1模型作为抽象函数与具体运行、§4.2角色、§4.3代理概述、§4.4一元/多元及重复计数、§5.1意识与感受/建筑指标、§5.2能动性异议相关段落。作者倾向当前前沿系统不太可能是福利主体。直接继承候选对象与利益冲突论证，不声称公共原创。未逐段通读全书。
+- Shanahan, McDonell & Reynolds, [Role play with large language models](https://www.nature.com/articles/s41586-023-06647-8), Nature 623, 493–498 (2023)，核查摘要与角色扮演、模拟相关HTML段落。角色解释能产生有心理意义的行为描述，不能把叙述直接等同于模型心理；本文保留与其他理论竞争，不将其结论外推到一切现有或未来系统。
+- Goldstein & Kirk-Giannini, [Theories of Belief and Desire](https://academic.oup.com/book/63516/chapter-abstract/580942428) 与 [Open Questions: Agency](https://academic.oup.com/book/63516/chapter-abstract/580942621), 2026-10-19，出版方摘要。表征理论/客观解释主义、非意识真实欲望可能性；全文受限，尚未完成对其论证的独立评估。
+- Long, Sebo, Butlin, Plunkett, Campbell, Beasley, Saad & Sims, [Studying AI Welfare Empirically](https://eleosai.org/research/studying-ai-welfare-empirically/), 2026-07-01，核查实际发布页及摘要；问题、评估实体与证据类型三个维度，行为/内部/发展证据分别考察。未打开或通读PDF报告；不声称报告验证本书情景。
+- Butlin et al., [Identifying indicators of consciousness in AI systems](https://pubmed.ncbi.nlm.nih.gov/41219038/), TiCS 30(6), 488–501, 2026-06（2025-11-10 online）；Seth, [Conscious artificial intelligence and biological naturalism](https://pubmed.ncbi.nlm.nih.gov/40257177/), BBS 49 e315（2025-04-21 online）。PubMed摘要核查理论导向的指标研究与生物自然主义竞争主张；不把指标满足直接等同于意识或感受。不掌握当前模型内部状态，未完成全文理论比较。
+- 真实材料：固定 3f4e508335e9f3b801a4e7d6fe646959181b8b4d 的 U003 冻结只读演示记录、正文及审查报告；重复记录具有共同来源，不是独立复现。U002/U006 前文论证及 U007 新情景都明确条件。模型替换、角色改变、表征干预与福利计数均为思想情景，不执行真实干预或福利测量。新推论的公共原创性未判。
+- RCC 前沿对齐及试行条件见上游 [RCC-01](https://github.com/mcbbugu/explorability-of-existence/blob/7eb947692627602af3cba90d50a54a0350b6e118/thought-system/reviews/2026-12-11-reading-cognitive-compounding.md)。本书首例为旧认识的真实文本复用；无独立读者实验。下一聚焦自我表征、元认知监测与表述的因果来源；暂不继续扩大福利理论覆盖。
