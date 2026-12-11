@@ -4,7 +4,7 @@
   "inputTree": "1698bce64c1b0c6a24971949b692aa6e8453bc06",
   "upstreamAtStart": "ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a",
   "date": "2026-12-11",
-  "stage": "A1-04",
+  "stage": "A1-05",
   "scope": "18 formal writing units; review records and supplementary U017-X excluded from formal text, considered as supporting material where relevant",
   "files": [
     {
@@ -110,14 +110,14 @@
       "sha": "c8e49c15a142338db491f8088ba40c381df30f4c",
       "bytes": 12292,
       "unit": 15,
-      "coverage": "pending original-text review"
+      "coverage": "full text including notes read; selected sources rechecked; frozen string-count and exhaustive-domain records recomputed"
     },
     {
       "path": "chapters/001-16.md",
       "sha": "e849cdbd89fa3d2fd8d113df0f2a5c39fd6edd92",
       "bytes": 10379,
       "unit": 16,
-      "coverage": "pending original-text review"
+      "coverage": "full text including notes read; selected sources rechecked; frozen string-count and exhaustive-domain records recomputed"
     },
     {
       "path": "chapters/001-17.md",
@@ -135,5 +135,5 @@
     }
   ],
   "limitations": "Coverage measures actual reading, not evidence validation, peer review, approval, or completion. File byte counts not word counts. No formal chapter assignments or revisions authorized.",
-  "next": "A1-05 U015–U016 full text and notes, then A1-06 U017–U018 and necessary supplementary material. Compare all manuscript blobs against pinned input before each batch. Complete original-text coverage before whole-book dependency and closure assessment."
+  "next": "A1-06 U017–U018 full text and notes, necessary U017-X and Q17-A1, recompute frozen rule records, then whole-book dependency, original-question, counterargument, reading-structure and closure assessment. Compare all manuscript blobs against pinned input before each batch."
 }
