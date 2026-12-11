@@ -144,3 +144,12 @@ Q09 有界重开：实际定向检索模型自身行为/正确性预测、置信
 - Xiao Zhang 等 [KnowledgeBerg](https://aclanthology.org/2026.findings-acl.548/), Findings of ACL 2026, 11272–11286，2026-07，正式会议 HTML 摘要：有界知识范围覆盖、要求识别与组合应用；不读 PDF、不采具体效果量。Yepeng Huang 等 [Do LLMs Know What to Ask and When?](https://www.microsoft.com/en-us/research/publication/do-llms-know-what-to-ask-and-when-evaluating-multi-turn-information-seeking/)，发布页2026-08，arXiv，核发布摘要；MT-InfoSeek 的信息充分性与生成准确性分开、存在提前停止，预设约束任务不代表未知问题的完全开放发现。未复算、未复现。
 - Unicode [UAX #29](https://www.unicode.org/reports/tr29/tr29-49.html)，检索时为 Unicode 18.0.0、Revision 49、2026-09-01，核 Summary、§1、§3 可见说明；[MDN String.length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length) 与 [Intl.Segmenter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter) HTML 说明。实际运行六样本三种计数，详 [U015-text-units-check.json](reviews/U015-text-units-check.json)；输入由研究者有意构造，非盲测、不是已发生的程序故障，未取得运行时Unicode/ICU版本或测试全部规范。字素簇为感知字符近似，与字形/存储长度不同。
 - ODC：认识逻辑、机器学习盲区、信息寻求、文字编码与语义规定各有独立职责。此处不为搜索而搜索、不将未知概念等同高置信错误或任何新信息。未执行模型、福利或独立读者实验，未主张公共原创。
+
+
+## U016 · 2026-12-11
+
+- Unicode Consortium, [UAX #29 Revision 49](https://www.unicode.org/reports/tr29/tr29-49.html)，2026-09-01，Unicode 18.0.0。实际核官方版本页及 §3.1.1 GB3–GB5：CR/LF 不分割，其他控制边界按规则处理。实际 JavaScript 穷举及重复核算见 [U016-ascii-domain-check.json](reviews/U016-ascii-domain-check.json)，16384 个有序对、9025 个可打印子域、唯一差异 CRLF (2,2,1)。这是选定范围内的实际运行证据；未取得运行时 Unicode/ICU 版本、未执行完整标准一致性测试，不从该有限域推出所有字符串或所有实现的性质。不视为对当前模型元认知或未觉察的直接实测。
+- [SEP, The Analysis of Knowledge, Pragmatic Encroachment](https://plato.stanford.edu/entries/knowledge-analysis/)，实际核当前 HTML 检索段：Stanley 2005、Fantl/McGrath 2009、Weatherson 2012/2024 及反对意见。争论实践因素能否直接构成知识差异，不能简化成实践风险只影响搜索努力；本文仅用共同安全记录方式的思想情景区分判断事实与适当行动，保留两类理论，不裁定知识构成标准。没有实际馆藏操作或决策实验。
+- [SEP, Inquiry](https://plato.stanford.edu/entries/inquiry/)，2026-11 首发，核 §1.3、§2 及 §3.2–3.3 的可见段落：探究目标与停止争论，问题进入研究、开展、解决、暂时放弃与重开；不同规范可能涉及知识、信念、认识改善，存在目标多元论/quietism。只承接时间结构及竞争规范，不主张原著全部通读或所有探究共有一种目标。
+- Arianna Falbo, [Inquiry for the mistaken and confused](https://doi.org/10.1111/phpr.13089)，Philosophy and Phenomenological Research 109(3):962–985，2024-07-18 online。实际核开放出版摘要及 Epistemic Improvement 的检索可见正文；探究许可要求不能合理确信探究不改善认识，改善含澄清预设、理解等。该规范仅必要条件，不从改善可能推必须继续，也不能把认识上有益等同为当前实践目标必需。未通读全文。U016 将此用于 Q07-A1 的真实阶段性返回，不认定福利问题已解。
+- ODC：形式/软件测试中的域覆盖、实践利害与知识的认识论、探究规范共同承担不同证明责任；陶片为条件思想情景，无真实人或模型对照；公共原创性未判。Q09 方向审查另见 [记录](reviews/Q09-direction-review.md)。下一 Q17 需定向核分布式知识、集体认识论、认知整合与群体判断，不把研究对象的归属预设为同一意识主体。

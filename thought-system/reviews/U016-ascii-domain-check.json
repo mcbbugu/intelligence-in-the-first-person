@@ -1,0 +1,27 @@
+{
+  "id": "U016-ascii-domain-check",
+  "scope": "Actual JS runtime enumeration of all ordered pairs of exactly two ASCII code points; printable subdomain 32..126 inclusive",
+  "methods": {
+    "codeUnits": "s.length",
+    "codePoints": "[...s].length",
+    "graphemes": "[...seg.segment(s)].length"
+  },
+  "total": 16384,
+  "printable": 9025,
+  "printableMismatch": 0,
+  "mismatches": [
+    {
+      "codes": [
+        13,
+        10
+      ],
+      "counts": [
+        2,
+        2,
+        1
+      ]
+    }
+  ],
+  "replay": "const seg=new Intl.Segmenter('en',{granularity:'grapheme'}); let total=0,printable=0,printableMismatch=0,mismatches=[]; for(let a=0;a<128;a++)for(let b=0;b<128;b++){const s=String.fromCharCode(a,b);const counts=[s.length,[...s].length,[...seg.segment(s)].length];total++;const pr=a>=32&&a<=126&&b>=32&&b<=126;if(pr)printable++;if(new Set(counts).size>1){mismatches.push({codes:[a,b],counts});if(pr)printableMismatch++;}}; ({total,printable,printableMismatch,mismatches})",
+  "limitations": "Runtime Unicode/ICU version not obtained. Conditional on correct implementation/measurement and stable environment. Does not establish all lengths, Unicode, or other implementations. Not model performance or actual model unawareness."
+}
