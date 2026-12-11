@@ -105,3 +105,15 @@ Q11 定向检索承诺、许诺、意图的时间结构及福利；实际核查�
 ## Q07-A1 · 2026-12-11
 
 定向对齐福利相关欲望与 AI 偏好测量，实际核查的来源、具体范围、反例及证据限制见 [Q07 证据路径审查](reviews/Q07-evidence-direction-review.md)。核心来源：Heathwood 2019（2017 在线）限定欲望满足论，Fanciullo 2025 对较早 AI 福利论证的反例，Goldstein/Kirk-Giannini 2026 新书第4/5章摘要，Tagliabue/Dung arXiv 2509.07961（正文标记更新2026-05-20），Mikaelson 等 arXiv 2511.13630（摘要/引言数值冲突及兑现、因果限制），Long 等 2026 发布页。只选一个限定福利理论作为判别挑战，不宣布理论已确证。无内部观测、独立模型实验或福利测量。下一阶段优先自我知识/能力预测及校准的证据，避免继续扩展一般福利理论。
+
+
+## U012 · 2026-12-11
+
+Q09 有界重开：实际定向检索模型自身行为/正确性预测、置信校准和元认知测量。来源及适用范围：
+- Felix Jedidja Binder 等，[Looking Inward](https://proceedings.iclr.cc/paper_files/paper/2025/hash/0a6059857ae5c82ea9726ee9282a7145-Abstract-Conference.html)，ICLR 2025，核正式会议摘要、[作者研究说明](https://felixbinder.net/research/2024/10/18/introspection-self-prediction.html)（2024-10-18，摘要/导言）：部分简单任务中自预测微调模型优于交叉预测模型，复杂及 OOD 任务未获得同样支持。未核全部控制或复现。
+- Hanqi Xiao 等，[Generalized Correctness Models](https://proceedings.mlr.press/v306/xiao26l.html)，ICML 2026，PMLR 306:138884–138908，核正式出版摘要：同一模型在正确性预测上通常未优于其他模型，目标模型历史预测资料有重要作用。预测对象、训练与信息条件和 Binder 研究不同，不能将二者判为直接互相反驳；未做实验设置逐项比较。
+- Nicolas Yax, Stefano Palminteri, Pierre-Yves Oudeyer，[LLMs learn different forms of metacognition when trained to predict their own accuracy](https://arxiv.org/abs/2609.33886)，2026-09-27 预印本，核摘要、§2 的正确性操作规定、§3.2–3.4、Discussion：十个开放权重模型，置信预测与正确性/输出分布集中程度的关联随训练材料距离改变。作者对信号来源的解释仍待进一步检验；本书不把相关性当作因果识别，不把集中度等同重复取样同答率，不复算论文统计。
+- Stephen M. Fleming & Hakwan C. Lau，[How to measure metacognition](https://doi.org/10.3389/fnhum.2014.00443)，2014-07-15，核期刊摘要、sensitivity/bias/efficiency 相关段落；区分平均置信与准确率吻合、辨别正误、控制基础能力后的效率，不将人类主观置信直接归给 AI。
+- Phil Blandfort & Urja Pawar，[Strangers to Themselves](https://arxiv.org/abs/2609.09899)，2026-09-09 预印本，核 arXiv 摘要：九类行为评估、第一人称/一般智能体/其他模型预测对照，未发现稳定自我专属预测优势；微调改变被预测行为且广泛迁移受限。未通读实验方法或复算，不做原研究中风险相关的行为测试。
+- 另定位 Christopher Ackerman [Evidence for Limited Metacognition in LLMs](https://arxiv.org/abs/2509.21545) (2025) 与 Jason Z Wang [MIRROR](https://arxiv.org/abs/2604.19809) (2026) 摘要，作为下一单元监测如何进入实际行动选择的候选入口，本轮不采用其具体结果为已充分审查的结论。
+- 实际给定二项概率分布核算保存于 [U012-distribution-check.json](reviews/U012-distribution-check.json)：相同输出分布和同答概率，与不同正确概率相容。只是算术反例、非模型数据或复现。海图、百题及体检均为思想例；真实仓库读取只提供曾完成一次操作的证据，并不自动证成一般未来能力。ODC：认识论、概率论、心理测量、模型评估各承担新职责。公共原创性未判，无新的独立模型或读者实证。

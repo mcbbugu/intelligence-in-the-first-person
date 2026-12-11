@@ -1,0 +1,32 @@
+{
+  "id": "U012-distribution-check",
+  "scope": "constructed binary response distributions; not model observations",
+  "method": "same probabilities, unique correct option differs; independent identically distributed repeat samples; sum of squares for agreement",
+  "cases": [
+    {
+      "id": "A_correct",
+      "probabilities": {
+        "A": 0.9,
+        "B": 0.1
+      },
+      "correct": "A",
+      "modalAnswer": "A",
+      "modalProbability": 0.9,
+      "independentRepeatAgreement": 0.82,
+      "correctnessProbability": 0.9
+    },
+    {
+      "id": "B_correct",
+      "probabilities": {
+        "A": 0.9,
+        "B": 0.1
+      },
+      "correct": "B",
+      "modalAnswer": "A",
+      "modalProbability": 0.9,
+      "independentRepeatAgreement": 0.82,
+      "correctnessProbability": 0.1
+    }
+  ],
+  "limitations": "Only stipulated inputs and checked arithmetic; no model queried, no inference about internal state, calibration or welfare. Distinguish modal probability, repeat agreement, correct-option probability; not an empirical replication of Yax et al."
+}
