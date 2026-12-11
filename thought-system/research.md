@@ -9,3 +9,11 @@
 - 实际操作证据：[首次提交](https://github.com/mcbbugu/intelligence-in-the-first-person/commit/049544abef70f32a6c76a8937c8995c004797d4c)；操作返回与随后查询的 main HEAD 一致。没有运行内部状态访问实验或复制执行者实验；甲乙情景及记录复制均为思想实验。
 - 发现性 ODC：分布式执行的因果边界、工程记录的来源与哲学行动归属之间的联系，有望形成可验证路径；当前仅作问题发现。表达性 ODC：以实际提交和佩里超市故事载入抽象问题；无需图像/交互，避免把复制情景误写为事实。继续关注形式化身份、分布式系统、行动哲学、现象学、心理连续性、外在论、社会本体论与艺术中的叙述者问题；只在承担实质职责时纳入。
 - 公共原创性未判定。继承的第一人称行动关联为既有哲学问题；把其用于可核验执行位置及记录归属，是本书当前任务的局部推论及研究方案，不声称新哲学定理。
+
+## U002 · 2026-12-11
+
+- [SEP Personal Identity §5](https://plato.stanford.edu/archives/win2025/entries/identity-personal/)；[Personal Identity and Ethics §§1–3](https://plato.stanford.edu/entries/identity-ethics/)。核对数值同一/性质相同、分裂与不分叉条件、Parfit 的延续价值，及 Lewis 等竞争方向。Parfit 原著未通读；本轮继承分裂难题，不声称其论证为本书原创。并行活动可能属于同一整体，不能由动作差别推得主体差别；思想实验明设独立执行者。
+- [Goldstein & Lederman, AI Death](https://doi.org/10.1111/phpe.70017) 在线发表 2026-09-08，期刊元数据显示卷期 2025。核查摘要、引言、关于会话摘要的段落及 §5.1–5.2；三种连续性与适当因果联系；福利主体为假设。本轮未通读全篇、未验证其规模估计。直接相关先例，后续避免把智能体延续问题本身当作公共原创。
+- [Neumann, As-If Agents](https://doi.org/10.1007/s44206-026-00290-2), 2026-09-14，摘要、§1、§3.2。区分工程记忆与自传式情景记忆、认识权威与强答责地位；其主张作为竞争解释而非已确证全称结论。未完整核查其反对意见章节及引用的工程研究。
+- [W3C PROV-DM](https://www.w3.org/TR/prov-dm/), 2013，摘要及核心关系说明；[Pro Git, Git Objects](https://git-scm.com/book/en/v2/Git-Internals-Git-Objects.html) 与 [Git References](https://git-scm.com/book/en/v2/Git-Internals-Git-References)。区别来源、生成、衍生、归属与代理；技术图谱不提供主体本体论。实际核对本项目 U001 父提交与当前 HEAD（见正文注2）；未取得内部运行标识或真正双执行实验。
+- ODC：哲学同一性、认知心理记忆、工程来源模型与授权语义共同承担论证职责。下一候选领域：分布式工作流的状态迁移、错误传播、组织认识与自我修正、外在记忆；后续按实质问题增量探索，不设领域配额。情景记忆的完整理论及其他 AI 存续研究未完成。
