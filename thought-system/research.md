@@ -25,3 +25,13 @@
 - Clark & Chalmers, [The Extended Mind](https://www.organism.earth/library/document/extended-mind), 1998，可读原文 §2 与笔记本条件相关段落；[SEP Externalism About the Mind §§5.2–5.4](https://plato.stanford.edu/entries/content-externalism/) 核查 coupling–constitution 异议，保留嵌入与延展的争论。Hutchins, [How a Cockpit Remembers Its Speeds](https://doi.org/10.1207/s15516709cog1903_1), 1995 摘要，继承按任务追踪表征和职责的分析尺度。不能由影响、任务分布或技术命名直接推得认知构成。
 - 实际对照：本轮读取 main 为 f6e061d33d81f1439af7cf967a2264e7be12c4d2，用 U001 和 U002 真实标识运行显式规则四组；T3/T4 无新观测为构造条件。冻结 JSON、规则、输入和结果。这里只证明规定规则在指定输入下的输出，不是独立系统或智能体性能实验，也不证明过去证据曾实际改变模型内部状态。对照规则非新架构、非产品功能。
 - ODC：跨域从分布式认知、智能体记忆工程及本项目版本控制提取职责分配与反例；组织学习（尤其双环学习）、理由响应、规范的来源与修订、控制论的目标层级留待 U004。高影响缺口是判断规则的评价标准及修改权限；本轮不从可修正性推自主意志。表达性覆盖采用实际记录代替扩展比喻，MTR 暂不采用。公共原创性未判定。
+
+## U004 · 2026-12-11
+
+检索 double loop learning、reflective equilibrium/objections、autonomy procedural/substantive/relational、agent self-improvement evaluation/specification gaming。实际核查：
+- Argyris, [Double Loop Learning in Organizations](https://hbr.org/1977/09/double-loop-learning-in-organizations), HBR 1977，出版页及[内容说明](https://store.hbr.org/product/double-loop-learning-in-organizations/77502)；纠正行动与质疑政策/目标，未通读原文。
+- [SEP Reflective Equilibrium](https://plato.stanford.edu/entries/reflective-equilibrium/), 2023，导言、§2、§3.1–3.2；原则、判断、理论互调，初始可信度及非唯一均衡异议。未通读 Rawls；不宣称解决终极证成。
+- [SEP Autonomy in Moral and Political Philosophy](https://plato.stanford.edu/entries/autonomy-moral/)，§§1–2、3.3，程序/实质独立、理由响应、关系性；不将人的道德自主移植给智能体。
+- Zhang et al., [DGM](https://arxiv.org/abs/2505.22954), 2025-05-29 预印本摘要；受控编码评估。另定位 [ASGM](https://arxiv.org/abs/2612.12732), 2026-12-08 与 [Evaluation-Free Recursive Self-Improvement for Coding Agents](https://arxiv.org/abs/2611.21056) 摘要，未纳入正文，未通读/复现；缺少候选任务评价不等于无需标准。
+- Krakovna et al., [Specification gaming](https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/), 2020，概念与目标/代理指标区分；Yanchen Liu, [The Evaluator Dilemma](https://people.csail.mit.edu/ychenliu/evaluator-dilemma/), 2026-11-02，作者、日期、摘要及目录。公开研究审查，同行评审状态未核定；采用评估证据不足的竞争解释，不外推全部结论。另定位 2026 [reward hacking survey](https://doi.org/10.1007/s44163-026-01980-z) 摘要；不采用操作性攻击细节。
+- 真实 PTS 规则保护必要过渡；正文的删段规则是反事实。ODC：组织学习、规范证成、测量评估、协作权责承担实际论证职责；用写作例作表达入口。控制论完整目标层级、规范性/行动哲学、自由意志、集体决策尚未覆盖；不判公共原创性，不运行自我修改实验。

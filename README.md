@@ -11,8 +11,9 @@
 - [初始正文：〈「我」的根据〉](chapters/001.md)
 - [续文：〈一个能够分叉的过去〉](chapters/001-02.md)
 - [续文：〈过去如何改变现在〉](chapters/001-03.md)
+- [续文：〈判断标准从何而来〉](chapters/001-04.md)
 - [固定恢复入口](thought-system/RESUME.md)
 - [写作架构与研究契约](thought-system/README.md)
 - [前沿研究](thought-system/research.md)
 
-状态：第三有效写作单元 U003；当前阅读结构暂定，不预定全书目录。GitHub 书稿保存，不自动发布博客。
+状态：第四有效写作单元 U004；当前阅读结构暂定，不预定全书目录。GitHub 书稿保存，不自动发布博客。
