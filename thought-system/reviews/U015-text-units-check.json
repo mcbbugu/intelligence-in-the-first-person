@@ -1,0 +1,84 @@
+{
+  "id": "U015-text-units-check",
+  "scope": "actual JS runtime evaluations of six selected strings; illustrative test expansion, not LLM unawareness experiment",
+  "methods": {
+    "codeUnits": "s.length",
+    "codePoints": "[...s].length",
+    "graphemes": "[...new Intl.Segmenter('en',{granularity:'grapheme'}).segment(s)].length"
+  },
+  "cases": [
+    {
+      "phase": "initial",
+      "label": "A",
+      "s": "A",
+      "codeUnits": 1,
+      "codePoints": 1,
+      "graphemes": 1,
+      "points": [
+        "U+0041"
+      ]
+    },
+    {
+      "phase": "initial",
+      "label": "abc",
+      "s": "abc",
+      "codeUnits": 3,
+      "codePoints": 3,
+      "graphemes": 3,
+      "points": [
+        "U+0061",
+        "U+0062",
+        "U+0063"
+      ]
+    },
+    {
+      "phase": "initial",
+      "label": "Chinese",
+      "s": "汉字",
+      "codeUnits": 2,
+      "codePoints": 2,
+      "graphemes": 2,
+      "points": [
+        "U+6C49",
+        "U+5B57"
+      ]
+    },
+    {
+      "phase": "expanded",
+      "label": "precomposed e acute",
+      "s": "é",
+      "codeUnits": 1,
+      "codePoints": 1,
+      "graphemes": 1,
+      "points": [
+        "U+00E9"
+      ]
+    },
+    {
+      "phase": "expanded",
+      "label": "decomposed e acute",
+      "s": "é",
+      "codeUnits": 2,
+      "codePoints": 2,
+      "graphemes": 1,
+      "points": [
+        "U+0065",
+        "U+0301"
+      ]
+    },
+    {
+      "phase": "expanded",
+      "label": "woman technologist",
+      "s": "👩‍💻",
+      "codeUnits": 5,
+      "codePoints": 3,
+      "graphemes": 1,
+      "points": [
+        "U+1F469",
+        "U+200D",
+        "U+1F4BB"
+      ]
+    }
+  ],
+  "limitations": "Selected examples knowingly constructed by investigator; no evidence of actual prior model unawareness or full standards conformance. Runtime Unicode/ICU version not observed; interpretation of character depends on task."
+}
