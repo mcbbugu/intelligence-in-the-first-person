@@ -2,8 +2,8 @@
   "id": "BookFn-R1",
   "sourceCommit": "b43cfd809cd67f52c222e2bdc56d7b394c20fd5d",
   "upstreamAtR1Start": "ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a",
-  "stage": "R1-06b",
-  "state": "all 18 original units mapped, framing complete, all nine candidate files read together; five bounded precision proposals remain unapplied; not adopted",
+  "stage": "R1-06c",
+  "state": "R1 research candidate ready for reading; all 18 source units mapped into nine text files; not adopted, not published, no independent reader review",
   "candidateFiles": [
     {
       "path": "thought-system/candidates/BookFn-R1/S01.md",
@@ -29,15 +29,15 @@
     },
     {
       "path": "thought-system/candidates/BookFn-R1/S03a.md",
-      "sha": "63aaceb02b0a34ca326b757583cdce6b18fdd212",
+      "sha": "63e4733b6f0e4dcc90333a58050f97477dbbb75f",
       "sourceUnits": [
         5,
         6,
         7
       ],
-      "bodyChars": 1903,
+      "bodyChars": 1934,
       "noteAnchors": 7,
-      "status": "candidate text and local review complete"
+      "status": "candidate precision edits complete, not adopted"
     },
     {
       "path": "thought-system/candidates/BookFn-R1/S03b.md",
@@ -77,15 +77,15 @@
     },
     {
       "path": "thought-system/candidates/BookFn-R1/S06.md",
-      "sha": "ad1f873ccba09c8e4832c91528cac05523e8d6d7",
+      "sha": "c98cb6a0c1e3ac9f47e4a2328d6fd1d999d7ae23",
       "sourceUnits": [
         17,
         18
       ],
       "supplementarySource": "U017-X object binding example; candidate incorporation only",
-      "bodyChars": 4949,
+      "bodyChars": 4964,
       "noteAnchors": 14,
-      "status": "candidate text and local review complete"
+      "status": "candidate precision edits complete, not adopted"
     }
   ],
   "coverage": {
@@ -111,7 +111,7 @@
     ],
     "totalOriginalUnits": 18
   },
-  "next": "R1-06c: resolve the exact candidate edits and presentation seams; keep independent reading and author adoption separate. Do not automatically adopt, publish, or expand.",
+  "next": "Stand by for new author direction, independent reader evidence, or genuinely decision-changing evidence. Do not repeat or expand the finished review.",
   "limitations": "Coverage is candidate source-unit mapping, not book completion; no author adoption, no independent reader evaluation. Candidate grouping does not determine formal chapter boundaries.",
   "candidateReadingOrder": [
     "INTRO.md",
@@ -151,5 +151,25 @@
     "relativeLinksResolved": 15,
     "independentReaderEvaluation": false,
     "authorAdopted": false
+  },
+  "precisionRevision": {
+    "baseCommit": "6d90959734370125114c6456bdae7f4e9d102739",
+    "review": "thought-system/reviews/BookFn-R1-06c.md",
+    "proposal": "thought-system/reviews/BookFn-R1-06b-edits.json",
+    "applied": 5,
+    "changed": {
+      "thought-system/candidates/BookFn-R1/S03a.md": {
+        "before": "63aaceb02b0a34ca326b757583cdce6b18fdd212",
+        "after": "63e4733b6f0e4dcc90333a58050f97477dbbb75f"
+      },
+      "thought-system/candidates/BookFn-R1/S06.md": {
+        "before": "ad1f873ccba09c8e4832c91528cac05523e8d6d7",
+        "after": "c98cb6a0c1e3ac9f47e4a2328d6fd1d999d7ae23"
+      }
+    },
+    "readingEntry": "thought-system/candidates/BookFn-R1/READING.md",
+    "readingEntrySha": "98b9470c4b1d4e2c5f507cea166e45c5a9dfcb71",
+    "independentReaderEvaluation": false,
+    "adopted": false
   }
 }
