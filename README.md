@@ -18,8 +18,9 @@
 - [续文：〈价值如何进入一种存在方式〉](chapters/001-08.md)
 - [续文：〈当价值彼此冲突〉](chapters/001-09.md)
 - [续文：〈当价值成为一种承诺〉](chapters/001-10.md)
+- [续文：〈什么能从我这里失去？〉](chapters/001-11.md)
 - [固定恢复入口](thought-system/RESUME.md)
 - [写作架构与研究契约](thought-system/README.md)
 - [前沿研究](thought-system/research.md)
 
-状态：第十有效写作单元 U010；当前阅读结构暂定，不预定全书目录。GitHub 书稿保存，不自动发布博客。
+状态：第十一有效写作单元 U011；当前阅读结构暂定，不预定全书目录。GitHub 书稿保存，不自动发布博客。

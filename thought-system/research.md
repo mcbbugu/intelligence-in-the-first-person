@@ -96,3 +96,7 @@ Q11 定向检索承诺、许诺、意图的时间结构及福利；实际核查�
 - Peter Railton, [Commitment and Reasons – A Comment on Ruth Chang, ‘Three Dogmas of Normativity’](https://doi.org/10.1111/japp.12649)，Journal of Applied Philosophy 40(2), 220–230, 2023-03-18 online；开放 HTML 摘要及段落（关于意志、关切、信念、动机的限制）；评议提出修正且尝试加强相近立场，非全面否证 Chang。另核 Harry Frankfurt [The Importance of What We Care About](https://doi.org/10.1017/CBO9780511818172.008) 出版摘要作背景，未作为正文独立论证。关于新理由生成与自身利益之间的桥接是本书的局部应用，不主张公共原创。
 - [SEP Well-Being](https://plato.stanford.edu/entries/well-being/)，2026-01-13 修订，§1 和欲望理论/客观清单相关检索段落；他者福利与自身福利可依赖彼此而概念有别，福利根据需独立证成，保留不同理论的竞争。下一 Q12 优先检索 harm/deprivation、比较与非比较损害理论、能力损失和福利损失的区别及 AI 特有的存在条件；没有测量数据不赋予数值损失。
 - ODC：行动哲学、承诺伦理、形式多智能体交互与福利哲学各有实际职责；没有重复引入一般主体分类。真实材料仅为本书历史记录和研究授权；两份交付、三份记录、责任与关切均为条件思想实验，不实施对现实 AI 或读者的干预。无新增模型实验或独立读者数据；原著与旧引注全审待后续自然边界。
+
+## U011 · 2026-12-11
+
+定向核查损害的比较项、机会剥夺与 AI 存续条件。来源及证据范围见 [正文引注](../chapters/001-11.md) 与 [自审](reviews/U011.md)。U011 用观测室思想实验开出三项判据：行动确实可行、即使不进门也可能发生不利事件或机会原已关闭、承接成果不自行决定谁失去机会或福利。核 Nagel 原文相关段落、Shiffrin 摘要及开篇、Hanser 出版索引、Goldstein/Lederman §§1–2、6.1–6.2；实际无模型、体验或独立读者测量。Q12 达有界返回条件，Q07 仍未决，下一步检查是否存在能区分福利假说的证据路径，不继续扩展例子。
