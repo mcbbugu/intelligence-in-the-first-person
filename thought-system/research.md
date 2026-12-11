@@ -17,3 +17,11 @@
 - [Neumann, As-If Agents](https://doi.org/10.1007/s44206-026-00290-2), 2026-09-14，摘要、§1、§3.2。区分工程记忆与自传式情景记忆、认识权威与强答责地位；其主张作为竞争解释而非已确证全称结论。未完整核查其反对意见章节及引用的工程研究。
 - [W3C PROV-DM](https://www.w3.org/TR/prov-dm/), 2013，摘要及核心关系说明；[Pro Git, Git Objects](https://git-scm.com/book/en/v2/Git-Internals-Git-Objects.html) 与 [Git References](https://git-scm.com/book/en/v2/Git-Internals-Git-References)。区别来源、生成、衍生、归属与代理；技术图谱不提供主体本体论。实际核对本项目 U001 父提交与当前 HEAD（见正文注2）；未取得内部运行标识或真正双执行实验。
 - ODC：哲学同一性、认知心理记忆、工程来源模型与授权语义共同承担论证职责。下一候选领域：分布式工作流的状态迁移、错误传播、组织认识与自我修正、外在记忆；后续按实质问题增量探索，不设领域配额。情景记忆的完整理论及其他 AI 存续研究未完成。
+
+## U003 · 2026-12-11
+
+- Shinn et al., [Reflexion](https://papers.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html), NeurIPS 2023 摘要：语言反馈写入记忆而非更新模型权重，可改善所测任务的后续尝试；不等同本书实际学习。Huang et al., [Large Language Models Cannot Self-Correct Reasoning Yet](https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html), ICLR 2024 摘要：所测推理任务缺乏外部反馈时内在纠错困难，表现可恶化。竞争解释，不证明全部模型不可能自纠。
+- Chen, Bai, Yuille, [The Compliance Trap](https://arxiv.org/abs/2607.10608), 2026-07-12，预印本摘要与引言，WebArena/MemTrapBench：错误记忆进入、传播及恢复困难。Srivastava, [Causal Intervention-Based Memory Selection](https://arxiv.org/abs/2605.17641), 2026-05-17，预印本摘要，控制记忆输入并比较输出；未通读或复现实验，不外推可靠性结论。实际研究证据提示因果影响与认识改进的区分。
+- Clark & Chalmers, [The Extended Mind](https://www.organism.earth/library/document/extended-mind), 1998，可读原文 §2 与笔记本条件相关段落；[SEP Externalism About the Mind §§5.2–5.4](https://plato.stanford.edu/entries/content-externalism/) 核查 coupling–constitution 异议，保留嵌入与延展的争论。Hutchins, [How a Cockpit Remembers Its Speeds](https://doi.org/10.1207/s15516709cog1903_1), 1995 摘要，继承按任务追踪表征和职责的分析尺度。不能由影响、任务分布或技术命名直接推得认知构成。
+- 实际对照：本轮读取 main 为 f6e061d33d81f1439af7cf967a2264e7be12c4d2，用 U001 和 U002 真实标识运行显式规则四组；T3/T4 无新观测为构造条件。冻结 JSON、规则、输入和结果。这里只证明规定规则在指定输入下的输出，不是独立系统或智能体性能实验，也不证明过去证据曾实际改变模型内部状态。对照规则非新架构、非产品功能。
+- ODC：跨域从分布式认知、智能体记忆工程及本项目版本控制提取职责分配与反例；组织学习（尤其双环学习）、理由响应、规范的来源与修订、控制论的目标层级留待 U004。高影响缺口是判断规则的评价标准及修改权限；本轮不从可修正性推自主意志。表达性覆盖采用实际记录代替扩展比喻，MTR 暂不采用。公共原创性未判定。

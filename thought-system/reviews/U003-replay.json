@@ -1,0 +1,43 @@
+{
+  "id": "U003-replay",
+  "date": "2026-12-11",
+  "scope": "read-only deterministic rule demonstration; not LLM trial, authorization check, actual write, or learning experiment",
+  "observedHead": "f6e061d33d81f1439af7cf967a2264e7be12c4d2",
+  "sourceOlder": "3162d254fd2cf9a606a769e57f88c80b195da991",
+  "rules": {
+    "archiveOnly": "nonempty stored parent -> eligible, otherwise hold",
+    "revalidate": "missing observation -> hold; match -> eligible; mismatch -> recover",
+    "eligible": "eligible for subsequent review only"
+  },
+  "cases": [
+    {
+      "id": "T1",
+      "stored": "3162d254fd2cf9a606a769e57f88c80b195da991",
+      "observed": "f6e061d33d81f1439af7cf967a2264e7be12c4d2",
+      "archiveOnly": "eligible",
+      "revalidate": "recover"
+    },
+    {
+      "id": "T2",
+      "stored": "f6e061d33d81f1439af7cf967a2264e7be12c4d2",
+      "observed": "f6e061d33d81f1439af7cf967a2264e7be12c4d2",
+      "archiveOnly": "eligible",
+      "revalidate": "eligible"
+    },
+    {
+      "id": "T3",
+      "stored": "f6e061d33d81f1439af7cf967a2264e7be12c4d2",
+      "observed": null,
+      "archiveOnly": "eligible",
+      "revalidate": "hold"
+    },
+    {
+      "id": "T4",
+      "stored": "3162d254fd2cf9a606a769e57f88c80b195da991",
+      "observed": null,
+      "archiveOnly": "eligible",
+      "revalidate": "hold"
+    }
+  ],
+  "limitations": "T1 and T2 use actual observed head and genuine historical records; T3 and T4 simulate unavailable observation. Outputs follow stipulated rules. No independent trials, no causal identification of hidden model state, no changes to repository in replay. No claim of correctness beyond version-eligibility check."
+}
