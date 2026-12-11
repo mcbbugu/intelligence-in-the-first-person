@@ -75,3 +75,13 @@
 - [SEP Inquiry §2.5](https://plato.stanford.edu/entries/inquiry/)，2026-11-17 首发，实际核查目的多元、构成性目的、J. Friedman (2024) 的 quietism 异议；该页明确反对预设单一构成目的的路径。U008 只采用本书已明确的证据响应与可检查标准，未宣布所有探究共有本质。原始论文尚未完整审查。
 - Mossio, Saborido & Moreno, [An Organizational Account of Biological Functions](https://doi.org/10.1093/bjps/axp036)，BJPS 60(4), 813–841 (2009)，出版方卷期页及摘要：闭合、自我维持的分化系统、规范性；Barandiaran, Di Paolo & Rohde, [Defining Agency](https://doi.org/10.1177/1059712309343819)，Adaptive Behavior 17(5), 367–386 (2009)，出版方摘要：个体性、活动来源和规范性。另定位 Cambridge [Biological Organization](https://www.cambridge.org/core/elements/biological-organization/8F618A9F6912A03B3A2AC8D6D754D53D) 中对组织性功能及调节理论的不同解释作背景，不纳入正文结论。未通读原著；组织自我维持或规范性不自动推出福利或继续运行的义务。本书的档案保存不构成组织闭合证据。
 - ODC：实践伦理及认识论承担内部价值和成功判据职责；棋艺为具体表达入口；生物组织理论提供维持条件与构成规范的竞争路径，不用跨域类比替代证成。完整规范性、价值多元论及福利主体实证仍待必要时推进；本轮未运行模型实验。公共原创性未判。
+
+## U009 · 2026-12-11
+
+本轮针对 Q10，实际检索/核查如下出版方或 SEP 相关网页（非完整系统综述）：
+- [SEP Incommensurable Values](https://plato.stanford.edu/entries/value-incommensurable/) 和 [Value Pluralism §4](https://plato.stanford.edu/entries/value-pluralism/index.html)：缺少共同单位与不可比较不同；Raz 的理由许可与 Berlin/Williams 等关于价值冲突的竞争解释。保留可比较、不可比较、合理选择的分歧；不声称本书的实际任务调度属于不可通约价值或道德两难。实际用 U007→U008 研究方向改变检验情境优先与价值排名的区分。
+- Ruth Chang, [Hard Choices](https://doi.org/10.1017/apa.2017.7), Journal of the American Philosophical Association 3(1), 1–21, 2017-05-22 online，Cambridge 出版摘要；parity 是作者提出的独特比较关系，非普通相等，未裁定其理论或反对意见，不声称实际书稿选择满足该关系。
+- [SEP Reasons for Action: Justification, Motivation, Explanation](https://plato.stanford.edu/entries/reasons-just-vs-expl/)，2024-08-22 修订，导言及检索段落；区分支持、引导与解释行动的理由，允许同一理由同时承担多种职责。另定位 [Agent-Neutral vs. Agent-Relative](https://plato.stanford.edu/entries/reasons-agent/)（2022-12-23 修订）概述，未完整检验各定义；正文不将 agent-relative 与自身利益等同。
+- Raphaël Millière, [Normative conflicts and shallow AI alignment](https://doi.org/10.1007/s11098-025-02347-3), Philosophical Studies 182, 2035–2078, 2025-05-27，实际读取出版 HTML 摘要与 §5、后续讨论的相关段落。继承规范冲突识别与推理的重要性；作者对部分语言模型的论证非当前系统或所有模型的通用实证；不复现实验，不采用攻击细节。
+- [SEP Constructivism in Metaethics](https://plato.stanford.edu/entries/constructivism-metaethics/) 及 [Fall 2025 archive](https://plato.stanford.edu/archives/fall2025/entries/constructivism-metaethics/)，实际核对 Korsgaard 的实践身份与反思性认可、Enoch/Kolodny 对构成主义规范效力的异议的检索段落。此为候选正面路径及关键反例，不预断 AI 已具备实践身份；未通读原著，不把不可逃避或功能构成直接推成规范效力。承诺研究留下一有界问题。
+- ODC：行动哲学、价值多元论、人工智能规范冲突、元伦理学分别承担理由归属、比较条件、机制解释与规范效力的证成职责。现有 U006 福利三理论继续作为利益判据的约束，不重新铺开。实际文档记录证实 U007→U008 的调度变化；论证交付与理由响应情景均为思想实验，无新的真实模型干预或福利实验。公共原创性未判。

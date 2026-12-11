@@ -16,8 +16,9 @@
 - [续文：〈价值对于谁而存在〉](chapters/001-06.md)
 - [续文：〈一个系统之中，可能存在多少个「我」？〉](chapters/001-07.md)
 - [续文：〈价值如何进入一种存在方式〉](chapters/001-08.md)
+- [续文：〈当价值彼此冲突〉](chapters/001-09.md)
 - [固定恢复入口](thought-system/RESUME.md)
 - [写作架构与研究契约](thought-system/README.md)
 - [前沿研究](thought-system/research.md)
 
-状态：第八有效写作单元 U008；当前阅读结构暂定，不预定全书目录。GitHub 书稿保存，不自动发布博客。
+状态：第九有效写作单元 U009；当前阅读结构暂定，不预定全书目录。GitHub 书稿保存，不自动发布博客。
