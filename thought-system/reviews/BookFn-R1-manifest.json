@@ -2,7 +2,7 @@
   "id": "BookFn-R1",
   "sourceCommit": "b43cfd809cd67f52c222e2bdc56d7b394c20fd5d",
   "upstreamAtR1Start": "ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a",
-  "stage": "R1-02a",
+  "stage": "R1-02b",
   "state": "separate candidate revision; not adopted",
   "candidateFiles": [
     {
@@ -38,6 +38,19 @@
       "bodyChars": 1903,
       "noteAnchors": 7,
       "status": "candidate text and local review complete"
+    },
+    {
+      "path": "thought-system/candidates/BookFn-R1/S03b.md",
+      "sha": "a6889eb13118b88fd89031d42cce4f975a8096a5",
+      "sourceUnits": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "bodyChars": 4917,
+      "noteAnchors": 16,
+      "status": "candidate text and local review complete"
     }
   ],
   "coverage": {
@@ -48,10 +61,21 @@
       4,
       5,
       6,
-      7
+      7,
+      8,
+      9,
+      10,
+      11
     ],
     "totalOriginalUnits": 18
   },
-  "next": "R1-02b: draft S03 continuation from U008–011; recheck concurrent progress and then combine only as a candidate.",
-  "limitations": "Coverage is candidate source-unit mapping, not book completion; no author adoption, no independent reader evaluation. Candidate grouping does not determine formal chapter boundaries."
+  "next": "R1-03: produce and audit S04 candidate revision U012–014, preserve frozen mathematical inputs, then S05–06, intro/conclusion and whole-book review.",
+  "limitations": "Coverage is candidate source-unit mapping, not book completion; no author adoption, no independent reader evaluation. Candidate grouping does not determine formal chapter boundaries.",
+  "candidateReadingOrder": [
+    "S01.md",
+    "S02.md",
+    "S03a.md",
+    "S03b.md"
+  ],
+  "groupingNote": "S03a and S03b are two continuous files of one candidate responsibility group S03; U011 serves its reverse test. No formal chapter adoption; no duplicate combined S03 file."
 }
