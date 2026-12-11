@@ -1,0 +1,139 @@
+{
+  "id": "BookFn-A1",
+  "inputCommit": "b43cfd809cd67f52c222e2bdc56d7b394c20fd5d",
+  "inputTree": "1698bce64c1b0c6a24971949b692aa6e8453bc06",
+  "upstreamAtStart": "ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a",
+  "date": "2026-12-11",
+  "stage": "A1-01",
+  "scope": "18 formal writing units; review records and supplementary U017-X excluded from formal text, considered as supporting material where relevant",
+  "files": [
+    {
+      "path": "chapters/001.md",
+      "sha": "6a384db3769b5d56cc12e9f98eeb01f14805b471",
+      "bytes": 8310,
+      "unit": 1,
+      "coverage": "full text including notes read; selected sources rechecked"
+    },
+    {
+      "path": "chapters/001-02.md",
+      "sha": "f77f3c3dc6b73068372410fa3a6108f67259ae8b",
+      "bytes": 9389,
+      "unit": 2,
+      "coverage": "full text including notes read; selected sources rechecked"
+    },
+    {
+      "path": "chapters/001-03.md",
+      "sha": "7c3fc60f6ac258225c04461c6fe1e2f6359195ec",
+      "bytes": 10043,
+      "unit": 3,
+      "coverage": "full text including notes read; selected sources rechecked"
+    },
+    {
+      "path": "chapters/001-04.md",
+      "sha": "4dd958281bbe899db64e83c3f841ec29bcf682ef",
+      "bytes": 9873,
+      "unit": 4,
+      "coverage": "full text including notes read; selected sources rechecked"
+    },
+    {
+      "path": "chapters/001-05.md",
+      "sha": "d88256fc47fbbd370c060ffff90528e05bcfff3e",
+      "bytes": 11434,
+      "unit": 5,
+      "coverage": "pending original-text review"
+    },
+    {
+      "path": "chapters/001-06.md",
+      "sha": "d431365a5bd09b9a64b78d68db1b6b4fdce23737",
+      "bytes": 10889,
+      "unit": 6,
+      "coverage": "pending original-text review"
+    },
+    {
+      "path": "chapters/001-07.md",
+      "sha": "857edb381a1e5bc8f43cb70b280c2199f33ab066",
+      "bytes": 11596,
+      "unit": 7,
+      "coverage": "pending original-text review"
+    },
+    {
+      "path": "chapters/001-08.md",
+      "sha": "6c62d38328a92354fa36d6961c0d44711ac9717b",
+      "bytes": 9832,
+      "unit": 8,
+      "coverage": "pending original-text review"
+    },
+    {
+      "path": "chapters/001-09.md",
+      "sha": "54d896461388c9e74b0160cadfd428036638be66",
+      "bytes": 11194,
+      "unit": 9,
+      "coverage": "pending original-text review"
+    },
+    {
+      "path": "chapters/001-10.md",
+      "sha": "912e430bf6699348b0a63b5d5dc80c1228079665",
+      "bytes": 10931,
+      "unit": 10,
+      "coverage": "pending original-text review"
+    },
+    {
+      "path": "chapters/001-11.md",
+      "sha": "bd1756250e10da596071ca04d2bd84ab87d9c9c0",
+      "bytes": 7123,
+      "unit": 11,
+      "coverage": "pending original-text review"
+    },
+    {
+      "path": "chapters/001-12.md",
+      "sha": "d56e9bc2dadeb2ade186177a5b457964920a32ac",
+      "bytes": 11683,
+      "unit": 12,
+      "coverage": "pending original-text review"
+    },
+    {
+      "path": "chapters/001-13.md",
+      "sha": "1f16b3a5d1209767d35dd1d7046d2338d0906558",
+      "bytes": 11838,
+      "unit": 13,
+      "coverage": "pending original-text review"
+    },
+    {
+      "path": "chapters/001-14.md",
+      "sha": "76f31ca686573ef0dafec7f11e33b5e5f6a0be50",
+      "bytes": 10818,
+      "unit": 14,
+      "coverage": "pending original-text review"
+    },
+    {
+      "path": "chapters/001-15.md",
+      "sha": "c8e49c15a142338db491f8088ba40c381df30f4c",
+      "bytes": 12292,
+      "unit": 15,
+      "coverage": "pending original-text review"
+    },
+    {
+      "path": "chapters/001-16.md",
+      "sha": "e849cdbd89fa3d2fd8d113df0f2a5c39fd6edd92",
+      "bytes": 10379,
+      "unit": 16,
+      "coverage": "pending original-text review"
+    },
+    {
+      "path": "chapters/001-17.md",
+      "sha": "9eea71e1af8416d01b8dd9363a2f5159877f33de",
+      "bytes": 6074,
+      "unit": 17,
+      "coverage": "pending original-text review"
+    },
+    {
+      "path": "chapters/001-18.md",
+      "sha": "16a782cc2f9d2a990d560dcf68e034832d1c9eed",
+      "bytes": 12179,
+      "unit": 18,
+      "coverage": "pending original-text review"
+    }
+  ],
+  "limitations": "Coverage measures actual reading, not evidence validation, peer review, approval, or completion. File byte counts not word counts. No formal chapter assignments or revisions authorized.",
+  "next": "A1-02 U005–U007 then continue U008–U011; compare remote manuscript against pinned manifest before each batch; update manifest only after actual reading."
+}
