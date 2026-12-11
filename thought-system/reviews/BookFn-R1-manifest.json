@@ -2,7 +2,7 @@
   "id": "BookFn-R1",
   "sourceCommit": "b43cfd809cd67f52c222e2bdc56d7b394c20fd5d",
   "upstreamAtR1Start": "ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a",
-  "stage": "R1-05",
+  "stage": "R1-06a",
   "state": "all 18 original units mapped to separate body candidates; introduction/conclusion and whole-book review pending; not adopted",
   "candidateFiles": [
     {
@@ -111,16 +111,34 @@
     ],
     "totalOriginalUnits": 18
   },
-  "next": "R1-06a: write actual candidate introduction and conclusion after reading the six candidate responsibility groups (seven files), A1-Synthesis and strongest competing accounts. Then R1-06b whole-book review, check original-to-candidate preservation, source and reader-side limitations, decide bounded candidate readiness and prepare author decision. No automatic adoption/publication/completion.",
+  "next": "R1-06b: whole-candidate audit of all nine files, key counterexamples and source/reader boundary; prepare author decision without adoption.",
   "limitations": "Coverage is candidate source-unit mapping, not book completion; no author adoption, no independent reader evaluation. Candidate grouping does not determine formal chapter boundaries.",
   "candidateReadingOrder": [
+    "INTRO.md",
     "S01.md",
     "S02.md",
     "S03a.md",
     "S03b.md",
     "S04.md",
     "S05.md",
-    "S06.md"
+    "S06.md",
+    "CONCLUSION.md"
   ],
-  "groupingNote": "S03a and S03b are two continuous files of one candidate responsibility group S03; U011 serves its reverse test. No formal chapter adoption; no duplicate combined S03 file."
+  "groupingNote": "S03a and S03b are two continuous files of one candidate responsibility group S03; U011 serves its reverse test. No formal chapter adoption; no duplicate combined S03 file.",
+  "framingFiles": [
+    {
+      "path": "thought-system/candidates/BookFn-R1/INTRO.md",
+      "sha": "f42a93e6cd44a718aef720de240cabedaff36e67",
+      "bodyChars": 1061,
+      "noteAnchors": 2,
+      "status": "candidate text and local review complete, not adopted"
+    },
+    {
+      "path": "thought-system/candidates/BookFn-R1/CONCLUSION.md",
+      "sha": "16e0dfba5060a09a00759935edc112c495bfab86",
+      "bodyChars": 1241,
+      "noteAnchors": 4,
+      "status": "candidate text and local review complete, not adopted"
+    }
+  ]
 }
