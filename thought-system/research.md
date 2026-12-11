@@ -117,3 +117,13 @@ Q09 有界重开：实际定向检索模型自身行为/正确性预测、置信
 - Phil Blandfort & Urja Pawar，[Strangers to Themselves](https://arxiv.org/abs/2609.09899)，2026-09-09 预印本，核 arXiv 摘要：九类行为评估、第一人称/一般智能体/其他模型预测对照，未发现稳定自我专属预测优势；微调改变被预测行为且广泛迁移受限。未通读实验方法或复算，不做原研究中风险相关的行为测试。
 - 另定位 Christopher Ackerman [Evidence for Limited Metacognition in LLMs](https://arxiv.org/abs/2509.21545) (2025) 与 Jason Z Wang [MIRROR](https://arxiv.org/abs/2604.19809) (2026) 摘要，作为下一单元监测如何进入实际行动选择的候选入口，本轮不采用其具体结果为已充分审查的结论。
 - 实际给定二项概率分布核算保存于 [U012-distribution-check.json](reviews/U012-distribution-check.json)：相同输出分布和同答概率，与不同正确概率相容。只是算术反例、非模型数据或复现。海图、百题及体检均为思想例；真实仓库读取只提供曾完成一次操作的证据，并不自动证成一般未来能力。ODC：认识论、概率论、心理测量、模型评估各承担新职责。公共原创性未判，无新的独立模型或读者实证。
+
+
+## U013 · 2026-12-11
+
+- Perdomo, Zrnic, Mendler-Dünner & Hardt, [Performative Prediction](https://proceedings.mlr.press/v119/perdomo20a.html), ICML 2020, PMLR 119:7599–7609，核正式摘要：预测经决策改变目标分布。只继承反馈问题，未完整核均衡、收敛等定理；条件预测反例不是其稳定性证明。
+- Lakkaraju 等，[The Selective Labels Problem](https://www.kdd.org/kdd2017/papers/view/the-selective-labels-problem-evaluating-algorithmic-predictions-in-the-pres), KDD 2017, 275–284, [DOI](https://doi.org/10.1145/3097983.3098066)，核会议摘要及[PubMed](https://pubmed.ncbi.nlm.nih.gov/29780658/)记录。选择决定可观测标签，限制直接评价；不套用其 contraction 方法，不把缺失标签与实际干预改变结局混作同一现象。
+- Nelson & Narens 1990 的 monitoring/control 区分据 Crystal & Foote, [Evaluating information-seeking approaches to metacognition](https://pmc.ncbi.nlm.nih.gov/articles/PMC4713033/), Current Zoology 57(4):531–542, 2011，核摘要、引言、Information monitoring and control 及相关反例段。继承监测与控制功能及简单行为规则的竞争解释，未通读 Nelson/Narens 原始章节，不将动物研究外推到模型的实际心理机制。
+- Christopher Ackerman, [Evidence for Limited Metacognition in LLMs](https://arxiv.org/abs/2509.21545), 2025-09-25 初版，核 arXiv 摘要与版本索引（2026-09-10 的 v3 提示），v3 HTML 无法访问。研究报告战略性利用置信/预期答案信息的证据并限定分辨精度与情境；未核最新版全文或复现。
+- Jason Z Wang, [MIRROR](https://arxiv.org/abs/2604.19809), 2026-04-15 预印本，核摘要，HTML 入口失败。作者报告部分模型自我知识未有效转化为行动选择、外部控制有改善；模型/实验条件不同，不采用精确效果量，不主张外部控制普遍优越或已证当前模型机制。未复算统计。
+- [U013-policy-check.json](reviews/U013-policy-check.json) 为实际算术核对：两世界、两组各50项、四种预先给定的策略，目标策略可观测概率相同，原未执行策略不同；W1 同预算的定向与随机期望正确数差15，W2差0。非模拟样本、模型数据或因果实证。区分风险与边际干预收益，资源只计查验次数。ODC：预测反馈、选择性观测、比较认知与元认知评估各承担实际职责；无新模型/独立读者实验，公共原创性未判。

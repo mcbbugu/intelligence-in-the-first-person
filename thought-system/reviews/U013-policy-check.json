@@ -1,0 +1,92 @@
+{
+  "id": "U013-policy-check",
+  "scope": "constructed arithmetic, no model observations",
+  "forecast": {
+    "target": "direct strategy",
+    "failureProbability": {
+      "low": 0.1,
+      "high": 0.8
+    }
+  },
+  "worlds": [
+    {
+      "id": "W1",
+      "groups": [
+        {
+          "name": "low",
+          "n": 50,
+          "direct": 0.9,
+          "assisted": 0.9
+        },
+        {
+          "name": "high",
+          "n": 50,
+          "direct": 0.2,
+          "assisted": 0.8
+        }
+      ],
+      "policies": [
+        {
+          "id": "direct",
+          "expectedCorrect": 55,
+          "assistedCount": 0
+        },
+        {
+          "id": "targeted",
+          "expectedCorrect": 85,
+          "assistedCount": 50
+        },
+        {
+          "id": "random_equal_budget",
+          "expectedCorrect": 70,
+          "assistedCount": 50
+        },
+        {
+          "id": "all_assisted",
+          "expectedCorrect": 85,
+          "assistedCount": 100
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "groups": [
+        {
+          "name": "low",
+          "n": 50,
+          "direct": 0.9,
+          "assisted": 0.9
+        },
+        {
+          "name": "high",
+          "n": 50,
+          "direct": 0.8,
+          "assisted": 0.8
+        }
+      ],
+      "policies": [
+        {
+          "id": "direct",
+          "expectedCorrect": 85,
+          "assistedCount": 0
+        },
+        {
+          "id": "targeted",
+          "expectedCorrect": 85,
+          "assistedCount": 50
+        },
+        {
+          "id": "random_equal_budget",
+          "expectedCorrect": 85,
+          "assistedCount": 50
+        },
+        {
+          "id": "all_assisted",
+          "expectedCorrect": 85,
+          "assistedCount": 100
+        }
+      ]
+    }
+  ],
+  "limitations": "Fixed stipulated group success probabilities, assistance cost only count, equal-budget random allocation uniform. No simulated or actual model trials. Targeted policy factual probabilities identical in both worlds, unobserved direct probability differs in high group; cannot infer counterfactual from observed target-policy outcomes alone."
+}

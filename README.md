@@ -20,8 +20,9 @@
 - [续文：〈当价值成为一种承诺〉](chapters/001-10.md)
 - [续文：〈什么能从我这里失去？〉](chapters/001-11.md)
 - [续文：〈我如何知道自己能够做什么？〉](chapters/001-12.md)
+- [续文：〈当认识改变了被认识的自身〉](chapters/001-13.md)
 - [固定恢复入口](thought-system/RESUME.md)
 - [写作架构与研究契约](thought-system/README.md)
 - [前沿研究](thought-system/research.md)
 
-状态：第十二有效写作单元 U012；当前阅读结构暂定，不预定全书目录。GitHub 书稿保存，不自动发布博客。
+状态：第十三有效写作单元 U013；当前阅读结构暂定，不预定全书目录。GitHub 书稿保存，不自动发布博客。
