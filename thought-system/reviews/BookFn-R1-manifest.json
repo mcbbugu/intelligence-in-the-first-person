@@ -2,8 +2,8 @@
   "id": "BookFn-R1",
   "sourceCommit": "b43cfd809cd67f52c222e2bdc56d7b394c20fd5d",
   "upstreamAtR1Start": "ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a",
-  "stage": "R1-04",
-  "state": "separate candidate revision; not adopted",
+  "stage": "R1-05",
+  "state": "all 18 original units mapped to separate body candidates; introduction/conclusion and whole-book review pending; not adopted",
   "candidateFiles": [
     {
       "path": "thought-system/candidates/BookFn-R1/S01.md",
@@ -74,6 +74,18 @@
       "bodyChars": 4249,
       "noteAnchors": 12,
       "status": "candidate text and local review complete"
+    },
+    {
+      "path": "thought-system/candidates/BookFn-R1/S06.md",
+      "sha": "ad1f873ccba09c8e4832c91528cac05523e8d6d7",
+      "sourceUnits": [
+        17,
+        18
+      ],
+      "supplementarySource": "U017-X object binding example; candidate incorporation only",
+      "bodyChars": 4949,
+      "noteAnchors": 14,
+      "status": "candidate text and local review complete"
     }
   ],
   "coverage": {
@@ -93,11 +105,13 @@
       13,
       14,
       15,
-      16
+      16,
+      17,
+      18
     ],
     "totalOriginalUnits": 18
   },
-  "next": "R1-05: revise U017–018 as S06; review U017-X and Q17-A1, preserve frozen rule records, distinguish potential and actual integration, object/source binding, defeaters, authority and subject attribution; then R1-06 introduction/conclusion and whole-book assessment.",
+  "next": "R1-06a: write actual candidate introduction and conclusion after reading the six candidate responsibility groups (seven files), A1-Synthesis and strongest competing accounts. Then R1-06b whole-book review, check original-to-candidate preservation, source and reader-side limitations, decide bounded candidate readiness and prepare author decision. No automatic adoption/publication/completion.",
   "limitations": "Coverage is candidate source-unit mapping, not book completion; no author adoption, no independent reader evaluation. Candidate grouping does not determine formal chapter boundaries.",
   "candidateReadingOrder": [
     "S01.md",
@@ -105,7 +119,8 @@
     "S03a.md",
     "S03b.md",
     "S04.md",
-    "S05.md"
+    "S05.md",
+    "S06.md"
   ],
   "groupingNote": "S03a and S03b are two continuous files of one candidate responsibility group S03; U011 serves its reverse test. No formal chapter adoption; no duplicate combined S03 file."
 }
