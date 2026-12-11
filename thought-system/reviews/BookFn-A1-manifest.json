@@ -4,7 +4,7 @@
   "inputTree": "1698bce64c1b0c6a24971949b692aa6e8453bc06",
   "upstreamAtStart": "ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a",
   "date": "2026-12-11",
-  "stage": "A1-01",
+  "stage": "A1-02",
   "scope": "18 formal writing units; review records and supplementary U017-X excluded from formal text, considered as supporting material where relevant",
   "files": [
     {
@@ -40,21 +40,21 @@
       "sha": "d88256fc47fbbd370c060ffff90528e05bcfff3e",
       "bytes": 11434,
       "unit": 5,
-      "coverage": "pending original-text review"
+      "coverage": "full text including notes read; selected sources rechecked"
     },
     {
       "path": "chapters/001-06.md",
       "sha": "d431365a5bd09b9a64b78d68db1b6b4fdce23737",
       "bytes": 10889,
       "unit": 6,
-      "coverage": "pending original-text review"
+      "coverage": "full text including notes read; selected sources rechecked"
     },
     {
       "path": "chapters/001-07.md",
       "sha": "857edb381a1e5bc8f43cb70b280c2199f33ab066",
       "bytes": 11596,
       "unit": 7,
-      "coverage": "pending original-text review"
+      "coverage": "full text including notes read; selected sources rechecked"
     },
     {
       "path": "chapters/001-08.md",
