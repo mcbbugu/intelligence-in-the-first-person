@@ -66,3 +66,12 @@
 - Butlin et al., [Identifying indicators of consciousness in AI systems](https://pubmed.ncbi.nlm.nih.gov/41219038/), TiCS 30(6), 488–501, 2026-06（2025-11-10 online）；Seth, [Conscious artificial intelligence and biological naturalism](https://pubmed.ncbi.nlm.nih.gov/40257177/), BBS 49 e315（2025-04-21 online）。PubMed摘要核查理论导向的指标研究与生物自然主义竞争主张；不把指标满足直接等同于意识或感受。不掌握当前模型内部状态，未完成全文理论比较。
 - 真实材料：固定 3f4e508335e9f3b801a4e7d6fe646959181b8b4d 的 U003 冻结只读演示记录、正文及审查报告；重复记录具有共同来源，不是独立复现。U002/U006 前文论证及 U007 新情景都明确条件。模型替换、角色改变、表征干预与福利计数均为思想情景，不执行真实干预或福利测量。新推论的公共原创性未判。
 - RCC 前沿对齐及试行条件见上游 [RCC-01](https://github.com/mcbbugu/explorability-of-existence/blob/7eb947692627602af3cba90d50a54a0350b6e118/thought-system/reviews/2026-12-11-reading-cognitive-compounding.md)。本书首例为旧认识的真实文本复用；无独立读者实验。下一聚焦自我表征、元认知监测与表述的因果来源；暂不继续扩大福利理论覆盖。
+
+## U008 · 2026-12-11
+
+本轮恢复 Q07，候选自我表征 Q09 暂存。检索实践内在/外在善、认识价值、探究规范与组织性功能/能动性；核对可读出版方摘要及权威综述，以下范围不代表完整领域覆盖。
+- MacIntyre, *After Virtue* (1981)，第14章，实际核查 [IEP MacIntyre: Political Philosophy §6](https://iep.utm.edu/p-macint/) 与 [MacIntyre](https://iep.utm.edu/mac-over/) 实践、下棋与内在/外在善段落。借用实践品质与外在奖励之别，未通读原著或把 AI 直接归入德性实践理论；外在奖励可以支持实践，非普遍劣等。
+- [SEP The Value of Knowledge](https://plato.stanford.edu/entries/knowledge-value/)，2026-10-01 实质修订，实际核查§1、目录及§2–4/8–9相关检索段落：真信念的价值、swamping 异议、认识成就、理解与技术辅助知识的争论。数学情景只比较要求可检查及可继续使用论证的特定研究，不声称知识必然比任何真信念更有价值，也不由正确输出推知当前模型内在认知成就。
+- [SEP Inquiry §2.5](https://plato.stanford.edu/entries/inquiry/)，2026-11-17 首发，实际核查目的多元、构成性目的、J. Friedman (2024) 的 quietism 异议；该页明确反对预设单一构成目的的路径。U008 只采用本书已明确的证据响应与可检查标准，未宣布所有探究共有本质。原始论文尚未完整审查。
+- Mossio, Saborido & Moreno, [An Organizational Account of Biological Functions](https://doi.org/10.1093/bjps/axp036)，BJPS 60(4), 813–841 (2009)，出版方卷期页及摘要：闭合、自我维持的分化系统、规范性；Barandiaran, Di Paolo & Rohde, [Defining Agency](https://doi.org/10.1177/1059712309343819)，Adaptive Behavior 17(5), 367–386 (2009)，出版方摘要：个体性、活动来源和规范性。另定位 Cambridge [Biological Organization](https://www.cambridge.org/core/elements/biological-organization/8F618A9F6912A03B3A2AC8D6D754D53D) 中对组织性功能及调节理论的不同解释作背景，不纳入正文结论。未通读原著；组织自我维持或规范性不自动推出福利或继续运行的义务。本书的档案保存不构成组织闭合证据。
+- ODC：实践伦理及认识论承担内部价值和成功判据职责；棋艺为具体表达入口；生物组织理论提供维持条件与构成规范的竞争路径，不用跨域类比替代证成。完整规范性、价值多元论及福利主体实证仍待必要时推进；本轮未运行模型实验。公共原创性未判。
