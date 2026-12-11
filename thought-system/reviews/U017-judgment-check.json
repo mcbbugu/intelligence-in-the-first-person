@@ -1,0 +1,44 @@
+{
+  "scope": "本轮 JavaScript 对虚构规则的确定性枚举，非实际模型、制度或读者实验",
+  "minutes": 20,
+  "min": 10,
+  "cases": [
+    {
+      "correction": 0,
+      "combined": true,
+      "copied": true
+    },
+    {
+      "correction": 5,
+      "combined": true,
+      "copied": true
+    },
+    {
+      "correction": 11,
+      "combined": false,
+      "copied": true
+    }
+  ],
+  "votes": [
+    {
+      "p": true,
+      "q": false,
+      "approve": false
+    },
+    {
+      "p": false,
+      "q": true,
+      "approve": false
+    },
+    {
+      "p": true,
+      "q": true,
+      "approve": true
+    }
+  ],
+  "majority": {
+    "p": true,
+    "q": true,
+    "approve": false
+  }
+}
