@@ -177,3 +177,8 @@ Q09 有界重开：实际定向检索模型自身行为/正确性预测、置信
 ## Q17-A1 · 2026-12-11
 
 定向核认知边界的相互可操纵性及修订的匹配跨层实验：Kaplan 2012、Baumgartner/Gebharter 2015 在线、Craver/Glennan/Povich 2021 的摘要，Gillett 等 2022 开放 HTML 导言和修订判据段，Maria Şerban 2026-02-05 开放 HTML 的 MIE 条件、理论还原批评及结论。来源与限定见 [方向审查](reviews/Q17-direction-review.md)。SM 自然触发核直接批评，不扩成一般机制哲学；MIE 能支持给定活动的因果中介，尚无足以在当前候选间裁定认识者边界的新证据。未复核全部文献/神经实验或做新模型测试。Q17 返回，下一 BookFn-A1。
+
+
+## BookFn-A1-S · 2026-12-11
+
+全书综合审查的新直接对齐：[Neumann 2026-09-14](https://link.springer.com/article/10.1007/s44206-026-00290-2) 开放原刊摘要、§1、§3.2 开篇；其强历时自我及答责异议与薄权威区别保留。[Massaguer Gómez 2026-06-30](https://link.springer.com/article/10.1007/s13347-026-01136-y) Philosophy & Technology 39:123，摘要、§1、§6/8 相关段，断言功能与断言权威/责任的竞争提案；不直接采其当前 LLM 非主体立场为定论。[SEP Epistemology of AI](https://plato.stanford.edu/entries/epistemology-ai/) 2026-10-16 首发，导言与§5.1，区分 AI 认识对象、人机耦合与主体解释尺度，明确前沿已有相近问题。[Şerban 2026](https://link.springer.com/article/10.1007/s13194-025-00714-9) 摘要，[AI Welfare](https://academic.oup.com/book/63516) 书目入口；书章全文及完整引用更正/影响数据未查。补核直接竞争解释服务终章与导论候选，不另开一般语言哲学、不主张公共原创。详 reviews/BookFn-A1-Synthesis.md。
