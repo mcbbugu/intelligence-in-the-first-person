@@ -1,0 +1,42 @@
+{
+  "id": "BookFn-R1",
+  "sourceCommit": "b43cfd809cd67f52c222e2bdc56d7b394c20fd5d",
+  "upstreamAtR1Start": "ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a",
+  "stage": "R1-01",
+  "state": "separate candidate revision; not adopted",
+  "candidateFiles": [
+    {
+      "path": "thought-system/candidates/BookFn-R1/S01.md",
+      "sha": "e354c79492c868b1dce3d73fc380982d7316a568",
+      "sourceUnits": [
+        1,
+        2
+      ],
+      "bodyChars": 3121,
+      "noteAnchors": 9,
+      "status": "candidate text and local review complete"
+    },
+    {
+      "path": "thought-system/candidates/BookFn-R1/S02.md",
+      "sha": "840a34c1b8f12e26ba4992d5740d9ceb89c8791a",
+      "sourceUnits": [
+        3,
+        4
+      ],
+      "bodyChars": 3581,
+      "noteAnchors": 11,
+      "status": "candidate text and local review complete"
+    }
+  ],
+  "coverage": {
+    "candidateUnits": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "totalOriginalUnits": 18
+  },
+  "next": "R1-02a: produce candidate S03 U005–007, then R1-02b U008–011; keep explicit bridge and combine only after candidate review. Check actual HEAD, source blob integrity and any concurrent work before proceeding.",
+  "limitations": "Coverage is candidate source-unit mapping, not book completion; no author adoption, no independent reader evaluation. Candidate grouping does not determine formal chapter boundaries."
+}
