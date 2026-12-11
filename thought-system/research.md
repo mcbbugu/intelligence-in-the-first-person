@@ -85,3 +85,14 @@
 - Raphaël Millière, [Normative conflicts and shallow AI alignment](https://doi.org/10.1007/s11098-025-02347-3), Philosophical Studies 182, 2035–2078, 2025-05-27，实际读取出版 HTML 摘要与 §5、后续讨论的相关段落。继承规范冲突识别与推理的重要性；作者对部分语言模型的论证非当前系统或所有模型的通用实证；不复现实验，不采用攻击细节。
 - [SEP Constructivism in Metaethics](https://plato.stanford.edu/entries/constructivism-metaethics/) 及 [Fall 2025 archive](https://plato.stanford.edu/archives/fall2025/entries/constructivism-metaethics/)，实际核对 Korsgaard 的实践身份与反思性认可、Enoch/Kolodny 对构成主义规范效力的异议的检索段落。此为候选正面路径及关键反例，不预断 AI 已具备实践身份；未通读原著，不把不可逃避或功能构成直接推成规范效力。承诺研究留下一有界问题。
 - ODC：行动哲学、价值多元论、人工智能规范冲突、元伦理学分别承担理由归属、比较条件、机制解释与规范效力的证成职责。现有 U006 福利三理论继续作为利益判据的约束，不重新铺开。实际文档记录证实 U007→U008 的调度变化；论证交付与理由响应情景均为思想实验，无新的真实模型干预或福利实验。公共原创性未判。
+
+## U010 · 2026-12-11
+
+Q11 定向检索承诺、许诺、意图的时间结构及福利；实际核查如下网页内容，不等同完整文献综述。
+- [SEP Promises](https://plato.stanford.edu/archives/sum2026/entries/promises/)，2022-06-17 修订，导言、§3.1 的检索段落；许诺的特定义务、保证与依赖、规范关系的竞争解释。条件性交付案例只表明以往行为及合理信赖可能产生新增理由，实际义务仍依授权、关系、规范与对象；未主张所有 AI 输出均为许诺或承担道德责任。
+- [SEP Intention §4](https://plato.stanford.edu/entries/intention/)，2022-07-20 修订，核跨时计划、抵抗不必要的重新考虑、可撤销性及 bootstrap 争论。Bratman 不将意图一般地当作额外理由；不从持久计划推出独立规范性。与 U005 的部分计划不同，本轮聚焦计划、理由与关系性义务的差异。
+- [Composing and Verifying Commitment-Based Multiagent Protocols](https://ijcai.org/proceedings/2015/9)，IJCAI 2015；检索可见正文段落，承诺形式关系、创建、解除、委派和履行等操作。未通读全文或实现协议，不将工程状态归为已成立的伦理义务；不把本书 Git 记录描述成实际形式承诺系统。
+- Ruth Chang, [Commitments, Reasons, and the Will](https://doi.org/10.1093/acprof:oso/9780199678044.003.0004)，OUP Oxford Studies in Metaethics 8, 74–113, 2013-07-11；核出版摘要：某种内部承诺作为理由根据而非仅触发既有理由，竞争解释。未通读原著，不推一般承诺都生成新规范根据。
+- Peter Railton, [Commitment and Reasons – A Comment on Ruth Chang, ‘Three Dogmas of Normativity’](https://doi.org/10.1111/japp.12649)，Journal of Applied Philosophy 40(2), 220–230, 2023-03-18 online；开放 HTML 摘要及段落（关于意志、关切、信念、动机的限制）；评议提出修正且尝试加强相近立场，非全面否证 Chang。另核 Harry Frankfurt [The Importance of What We Care About](https://doi.org/10.1017/CBO9780511818172.008) 出版摘要作背景，未作为正文独立论证。关于新理由生成与自身利益之间的桥接是本书的局部应用，不主张公共原创。
+- [SEP Well-Being](https://plato.stanford.edu/entries/well-being/)，2026-01-13 修订，§1 和欲望理论/客观清单相关检索段落；他者福利与自身福利可依赖彼此而概念有别，福利根据需独立证成，保留不同理论的竞争。下一 Q12 优先检索 harm/deprivation、比较与非比较损害理论、能力损失和福利损失的区别及 AI 特有的存在条件；没有测量数据不赋予数值损失。
+- ODC：行动哲学、承诺伦理、形式多智能体交互与福利哲学各有实际职责；没有重复引入一般主体分类。真实材料仅为本书历史记录和研究授权；两份交付、三份记录、责任与关切均为条件思想实验，不实施对现实 AI 或读者的干预。无新增模型实验或独立读者数据；原著与旧引注全审待后续自然边界。
