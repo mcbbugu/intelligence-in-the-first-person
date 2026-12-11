@@ -127,3 +127,11 @@ Q09 有界重开：实际定向检索模型自身行为/正确性预测、置信
 - Christopher Ackerman, [Evidence for Limited Metacognition in LLMs](https://arxiv.org/abs/2509.21545), 2025-09-25 初版，核 arXiv 摘要与版本索引（2026-09-10 的 v3 提示），v3 HTML 无法访问。研究报告战略性利用置信/预期答案信息的证据并限定分辨精度与情境；未核最新版全文或复现。
 - Jason Z Wang, [MIRROR](https://arxiv.org/abs/2604.19809), 2026-04-15 预印本，核摘要，HTML 入口失败。作者报告部分模型自我知识未有效转化为行动选择、外部控制有改善；模型/实验条件不同，不采用精确效果量，不主张外部控制普遍优越或已证当前模型机制。未复算统计。
 - [U013-policy-check.json](reviews/U013-policy-check.json) 为实际算术核对：两世界、两组各50项、四种预先给定的策略，目标策略可观测概率相同，原未执行策略不同；W1 同预算的定向与随机期望正确数差15，W2差0。非模拟样本、模型数据或因果实证。区分风险与边际干预收益，资源只计查验次数。ODC：预测反馈、选择性观测、比较认知与元认知评估各承担实际职责；无新模型/独立读者实验，公共原创性未判。
+
+
+## U014 · 2026-12-11
+
+- Rummens & Cuypers, [Determinism and the Paradox of Predictability](https://doi.org/10.1007/s10670-009-9199-1), Erkenntnis 72, 233–249 (2010)，2009-11-25 在线。实读 Springer 开放 HTML 摘要、§§2–3 的披露/反预测条件、方程、默认预测及相关论述，并核参考文献中 Michael Scriven (1965), An Essential Unpredictability in Human Behaviour, pp.411–425。未通读 Scriven 原著，不将二元反预测或默认报告的例子冒充原创。Wolpert [Physical limits of inference](https://doi.org/10.1016/j.physd.2008.03.040) (2008) 出版摘要作更广数学背景，未调用其推断装置定理。
+- Victor Gijsbers, [The Paradox of Predictability](https://doi.org/10.1007/s10670-020-00369-3), Erkenntnis 88, 579–596 (2023)，2021-03-19 在线，实读摘要、§§1–2、4 的反预测装置、保密反例及不可判定性解释。Stefan Rummens, [The Roots of the Paradox of Predictability: A Reply to Gijsbers](https://doi.org/10.1007/s10670-022-00617-8), Erkenntnis 89, 2097–2104 (2024)，2022-09-16 在线，核摘要及注1–2（正文访问受限），反对把所有例子归因于不可判定性。本文不裁定广义争论，有限二元响应本身可计算，给定协议不满足不动点是不同主张。
+- Oesterheld, Treutlein, Cooper & Hudson, [Incentivizing Honest Performative Predictions with Proper Scoring Rules](https://proceedings.mlr.press/v216/oesterheld23a.html), UAI 2023, PMLR 216:1564–1574，核正式摘要：报告后信念与报告相符的固定点、分数最优与诚实报告可分离。本文的响应概率不动点为构造的简化关系，未套用评分规则定理或复现实验。Farina & Perdomo, [The Stability of Online Algorithms in Performative Prediction](https://arxiv.org/abs/2602.24207), 2026-02-27，核预印本摘要，随机化与混合施为稳定性；只作近期线索，不把其结果当作本例单次精确预报存在的证明。
+- [U014-fixed-point-check.json](reviews/U014-fixed-point-check.json)：实际枚举四个二元确定性函数的8项输入输出，核查不动点集合；概率补数以代数验证唯一0.5，阈值反应分两个区间排除不动点。不是实测 AI、自由意志或意识。ODC：形式逻辑、预测哲学、反馈预测各有具体职责。下一 Q15 转向未知问题如何被发现的认识条件，不继续扩大反预测/不可判定性例子。

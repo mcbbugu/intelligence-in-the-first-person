@@ -1,0 +1,108 @@
+{
+  "id": "U014-fixed-point-check",
+  "scope": "finite truth tables and specified probability response maps, not model observations",
+  "rules": [
+    {
+      "id": "always_0",
+      "cases": [
+        {
+          "prediction": 0,
+          "action": 0,
+          "correct": true
+        },
+        {
+          "prediction": 1,
+          "action": 0,
+          "correct": false
+        }
+      ],
+      "fixedPoints": [
+        0
+      ]
+    },
+    {
+      "id": "follow",
+      "cases": [
+        {
+          "prediction": 0,
+          "action": 0,
+          "correct": true
+        },
+        {
+          "prediction": 1,
+          "action": 1,
+          "correct": true
+        }
+      ],
+      "fixedPoints": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "opposite",
+      "cases": [
+        {
+          "prediction": 0,
+          "action": 1,
+          "correct": false
+        },
+        {
+          "prediction": 1,
+          "action": 0,
+          "correct": false
+        }
+      ],
+      "fixedPoints": []
+    },
+    {
+      "id": "always_1",
+      "cases": [
+        {
+          "prediction": 0,
+          "action": 1,
+          "correct": false
+        },
+        {
+          "prediction": 1,
+          "action": 1,
+          "correct": true
+        }
+      ],
+      "fixedPoints": [
+        1
+      ]
+    }
+  ],
+  "probabilityCases": [
+    {
+      "id": "random_complement",
+      "response": "Pr(action=1|report=p)=1-p",
+      "domain": "[0,1]",
+      "algebra": "p=1-p iff 2p=1",
+      "fixedPoints": [
+        0.5
+      ],
+      "check": true
+    },
+    {
+      "id": "deterministic_threshold",
+      "response": "1 for p<0.5, 0 for p>=0.5",
+      "domain": "[0,1]",
+      "ranges": [
+        {
+          "range": "[0,0.5)",
+          "response": 1,
+          "canEqual": false
+        },
+        {
+          "range": "[0.5,1]",
+          "response": 0,
+          "canEqual": false
+        }
+      ],
+      "fixedPoints": []
+    }
+  ],
+  "limitations": "Fixed response and report protocol assumed. No claims about actual models, consciousness, freedom, computational undecidability or empirical calibration. Random-complement example concerns conditional probability, not exact realization."
+}
